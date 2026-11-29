@@ -28,3 +28,12 @@ Style/StringLiterals:
   - "Gemfile"
   - "spec/**/*"
   - "db/seeds.rb"
+
+# RSpecでcontext "〇〇の場合"という書き方をした場合、違反が出ないように設定
+# テストのcontext,itを日本語で記述したいため
+# ルールをオフにすると、contextが状況を表しているかチェックしなくなり、テストがどの場合を想定しているのか分からなくなる
+# そのため、AllowedPatternsで「場合」で終わる形だけを許可した
+# 英語でcontext,itを記述する際の書き方(when / with / without)はそのまま残っている
+RSpec/ContextWording:
+  AllowedPatterns:
+  - "場合$"
