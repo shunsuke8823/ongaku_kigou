@@ -8,4 +8,6 @@ class MusicalSymbol < ApplicationRecord
 
   has_many :symbol_features, dependent: :destroy
   has_many :features, through: :symbol_features
+  has_many :symbol_categories, dependent: :destroy
+  has_many :categories, through: :symbol_categories
 end
