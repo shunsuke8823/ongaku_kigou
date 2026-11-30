@@ -10,9 +10,20 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_28_131426) do
+ActiveRecord::Schema[8.1].define(version: 2026_11_30_055534) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
+
+  create_table "features", force: :cascade do |t|
+    t.string "name", null: false
+    t.string "feature_image", null: false
+    t.integer "position", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["feature_image"], name: "index_features_on_feature_image", unique: true
+    t.index ["name"], name: "index_features_on_name", unique: true
+    t.index ["position"], name: "index_features_on_position", unique: true
+  end
 
   create_table "musical_symbols", force: :cascade do |t|
     t.string "name", null: false
