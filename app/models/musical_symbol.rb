@@ -5,4 +5,7 @@ class MusicalSymbol < ApplicationRecord
   validates :official_meaning, presence: true
   validates :child_meaning, presence: true
   validates :playing_point, presence: true
+
+  has_many :symbol_features, dependent: :destroy
+  has_many :features, through: :symbol_features
 end
