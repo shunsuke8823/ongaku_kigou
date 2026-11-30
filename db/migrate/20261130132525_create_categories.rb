@@ -1,0 +1,11 @@
+class CreateCategories < ActiveRecord::Migration[8.1]
+  def change
+    create_table :categories do |t|
+      t.string :name, null: false, index: { unique: true }
+      t.string :category_image, null: false, index: { unique: true }
+      t.integer :position, null: false, index: { unique: true }
+
+      t.timestamps
+    end
+  end
+end
