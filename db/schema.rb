@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_12_01_102237) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_01_113122) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -77,8 +77,21 @@ ActiveRecord::Schema[8.1].define(version: 2026_12_01_102237) do
     t.index ["musical_symbol_id"], name: "index_symbol_features_on_musical_symbol_id"
   end
 
+  create_table "symbol_sources", force: :cascade do |t|
+    t.bigint "musical_symbol_id", null: false
+    t.bigint "source_id", null: false
+    t.integer "page"
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["musical_symbol_id", "source_id"], name: "index_symbol_sources_on_musical_symbol_id_and_source_id", unique: true
+    t.index ["musical_symbol_id"], name: "index_symbol_sources_on_musical_symbol_id"
+    t.index ["source_id"], name: "index_symbol_sources_on_source_id"
+  end
+
   add_foreign_key "symbol_categories", "categories"
   add_foreign_key "symbol_categories", "musical_symbols"
   add_foreign_key "symbol_features", "features"
   add_foreign_key "symbol_features", "musical_symbols"
+  add_foreign_key "symbol_sources", "musical_symbols"
+  add_foreign_key "symbol_sources", "sources"
 end
