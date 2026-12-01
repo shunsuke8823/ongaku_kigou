@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_133958) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_01_102237) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -46,6 +46,15 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_133958) do
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
     t.index ["name"], name: "index_musical_symbols_on_name", unique: true
+  end
+
+  create_table "sources", force: :cascade do |t|
+    t.string "title", null: false
+    t.string "author", null: false
+    t.string "publisher", null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["title", "author", "publisher"], name: "index_sources_on_title_and_author_and_publisher", unique: true
   end
 
   create_table "symbol_categories", force: :cascade do |t|
