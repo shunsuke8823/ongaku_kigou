@@ -1,10 +1,10 @@
 FactoryBot.define do
   factory :musical_symbol do
-    name { "MyString" }
-    furigana { "MyString" }
-    symbol_image { "MyString" }
-    official_meaning { "MyText" }
-    child_meaning { "MyText" }
-    playing_point { "MyText" }
+    name { "スタッカート" }
+    furigana { "すたっかーと" }
+    symbol_image { "staccato.svg" }
+    official_meaning { "音を短く切って弾く" }
+    child_meaning { "音をみじかく切ってね、のしるし" }
+    playing_point { "ボールがはねるように、ポンッとゆびをはなそう" }
   end
 end
