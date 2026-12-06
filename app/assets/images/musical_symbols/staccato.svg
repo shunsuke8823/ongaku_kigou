@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="スタッカート">
+  <title>スタッカート</title>
+<g opacity="0.3">
+    <ellipse cx="96" cy="90" rx="13" ry="9" transform="rotate(-20 96 90)" fill="currentColor"/>
+    <line x1="107.5" y1="87" x2="107.5" y2="20" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <circle cx="96" cy="128" r="8" fill="currentColor"/>
+</svg>
