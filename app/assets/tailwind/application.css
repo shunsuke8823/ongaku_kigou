@@ -1,1 +1,6 @@
 @import "tailwindcss";
+
+@theme {
+  --color-ink: #34355A;
+  --color-peach: #FFE0D2;
+}
