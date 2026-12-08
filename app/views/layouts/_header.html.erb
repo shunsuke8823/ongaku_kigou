@@ -1,0 +1,15 @@
+<header class="sticky top-0 z-10 border-b-[3px] border-b-peach bg-white">
+  <div class="flex justify-between items-center max-w-md w-full mx-auto py-2.5 px-3.5 md:max-w-2xl">
+    <%= link_to root_path, class: "flex gap-2 items-center" do %>
+      <%= image_tag "header_logo.svg", alt: "", class: "size-10 rounded-[11px]" %>
+      <div class="text-ink text-sm font-black leading-tight">
+        <p>かたちで はっけん！</p>
+        <p>おんがくきごう♪</p>
+      </div>
+    <% end %>
+
+    <%= link_to "#", class: "flex gap-1 items-center min-h-11 px-3.5 rounded-full border-2 border-ink bg-white text-ink text-[15px] font-bold" do %>
+      <span aria-hidden="true">？</span>つかいかた
+    <% end %>
+  </div>
+</header>
