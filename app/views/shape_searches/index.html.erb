@@ -9,4 +9,17 @@
     <p><%= feature.name %></p>
   <% end %>
 <% end %>
-  
+
+<p>えらんだ かたち</p>
+<p>もう いちど おすと はずれるよ</p>
+<% if @selected_feature_ids.any? %>
+  <% @selected_features.each do |feature| %>
+    <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+    <%= feature.name %>
+    <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.name}を はずす" } do %>
+      <span aria-hidden="true">×</span>
+    <% end %>
+  <% end %>
+<% else %>
+  <p>まだ えらんで いないよ</p>
+<% end %>
