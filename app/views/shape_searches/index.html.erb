@@ -23,3 +23,11 @@
 <% else %>
   <p>まだ えらんで いないよ</p>
 <% end %>
+
+<% if @selected_feature_ids.any? %>
+  <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
+  <% @found_symbols.each do |musical_symbol| %>
+    <%= image_tag "musical_symbols/#{musical_symbol.symbol_image}", alt: "" %>
+    <p><%= musical_symbol.name %></p>
+  <% end %>
+<% end %>
