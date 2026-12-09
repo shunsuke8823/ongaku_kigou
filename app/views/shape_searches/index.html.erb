@@ -1,4 +1,5 @@
-<div>
-  <h1 class="font-bold text-4xl">ShapeSearches#index</h1>
-  <p>Find me in app/views/shape_searches/index.html.erb</p>
-</div>
+<% @features.each do |feature| %>
+  <%= image_tag "features/#{feature.feature_image}", alt: "" %>
+  <p><%= feature.name %></p>
+<% end %>
+  
