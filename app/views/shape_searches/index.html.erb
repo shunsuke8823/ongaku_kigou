@@ -1,5 +1,12 @@
 <% @features.each do |feature| %>
-  <%= image_tag "features/#{feature.feature_image}", alt: "" %>
-  <p><%= feature.name %></p>
+  <% if @selected_feature_ids.include?(feature.id) %>
+    <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+  <% else %>
+    <% next_feature_ids = @selected_feature_ids + [feature.id] %>
+  <% end %>
+  <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
+    <%= image_tag "features/#{feature.feature_image}", alt: "" %>
+    <p><%= feature.name %></p>
+  <% end %>
 <% end %>
   
