@@ -4,5 +4,11 @@
         class: "max-h-14 w-auto",
         aria_hidden: true %>
   </div>
-  <p class="text-sm font-black leading-tight"><%= musical_symbol.name %></p>
+  <div class="text-sm font-black leading-tight">
+    <% if needs_ruby?(musical_symbol.name) %>
+      <ruby><%= musical_symbol.name %><rt class="text-[9px]"><%= musical_symbol.furigana %></rt></ruby>
+    <% else %>
+      <%= musical_symbol.name %>
+    <% end %>
+  </div>
 <% end %>
