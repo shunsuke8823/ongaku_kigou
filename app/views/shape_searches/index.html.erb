@@ -9,7 +9,7 @@
       <% next_feature_ids = @selected_feature_ids + [feature.id] %>
     <% end %>
     <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
-      <%= image_tag "features/#{feature.feature_image}", alt: "" %>
+      <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
       <p><%= feature.furigana %></p>
     <% end %>
   <% end %>
@@ -31,7 +31,7 @@
   <% if @selected_feature_ids.any? %>
     <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
     <% @found_symbols.each do |musical_symbol| %>
-      <%= image_tag "musical_symbols/#{musical_symbol.symbol_image}", alt: "" %>
+      <%= inline_svg_tag "musical_symbols/#{musical_symbol.symbol_image}", aria_hidden: true %>
       <p><%= musical_symbol.name %></p>
     <% end %>
   <% end %>
