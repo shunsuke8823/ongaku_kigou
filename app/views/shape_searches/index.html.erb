@@ -10,7 +10,7 @@
     <% end %>
     <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
       <%= image_tag "features/#{feature.feature_image}", alt: "" %>
-      <p><%= feature.name %></p>
+      <p><%= feature.furigana %></p>
     <% end %>
   <% end %>
 
@@ -19,8 +19,8 @@
   <% if @selected_feature_ids.any? %>
     <% @selected_features.each do |feature| %>
       <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-      <%= feature.name %>
-      <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.name}を はずす" } do %>
+      <%= feature.furigana %>
+      <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.furigana}を はずす" } do %>
         <span aria-hidden="true">×</span>
       <% end %>
     <% end %>
