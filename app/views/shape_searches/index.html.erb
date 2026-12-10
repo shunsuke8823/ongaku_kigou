@@ -12,7 +12,7 @@
       <% end %>
       <%= link_to shape_searches_path(feature_ids: next_feature_ids), class: "flex flex-col items-center gap-1.5 pt-1" do %>
         <span class="<%= class_names(
-          "relative flex justify-center items-center size-14.5 rounded-full border-[3px]",
+          "relative flex justify-center items-center size-14.5 rounded-full border-3",
           "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
           "border-coral-dark bg-coral text-white shadow-pressed translate-y-1": selected
         ) %>">
@@ -33,19 +33,28 @@
     <% end %>
   </div>
 
-  <p>えらんだ かたち</p>
-  <p>もう いちど おすと はずれるよ</p>
-  <% if @selected_feature_ids.any? %>
-    <% @selected_features.each do |feature| %>
-      <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-      <%= feature.furigana %>
-      <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.furigana}を はずす" } do %>
-        <span aria-hidden="true">×</span>
-      <% end %>
+  <div class="flex flex-col gap-2 rounded-[20px] border-3 border-dashed border-coral-light bg-white p-3">
+    <div class="flex justify-between items-baseline">
+      <p class="text-sm text-coral-dark font-black">えらんだ かたち</p>
+      <p class="text-xs text-ink-soft font-bold">もう いちど おすと はずれるよ</p>
+    </div>
+    <% if @selected_feature_ids.any? %>
+      <div class="flex flex-wrap gap-2">
+        <% @selected_features.each do |feature| %>
+          <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+          <%= link_to shape_searches_path(feature_ids: next_feature_ids),
+                class: "flex items-center gap-1.5 min-h-11 rounded-full bg-coral text-white font-black pl-3.5 pr-2.5",
+                aria: { label: "#{feature.furigana}を はずす" } do %>
+            <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-3.5" %>
+            <%= feature.furigana %>
+            <span class="flex justify-center items-center size-6 rounded-full bg-white text-coral" aria-hidden="true">×</span>
+          <% end %>
+        <% end %>
+      </div>
+    <% else %>
+      <p class="text-[15px] text-ink-soft font-bold">まだ えらんで いないよ</p>
     <% end %>
-  <% else %>
-    <p>まだ えらんで いないよ</p>
-  <% end %>
+  </div>
 
   <% if @selected_feature_ids.any? %>
     <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
