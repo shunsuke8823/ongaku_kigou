@@ -2,7 +2,7 @@ features = YAML.load_file(Rails.root.join("db", "seeds", "features.yml"))
 
 features.each do |yaml_feature|
   feature = Feature.find_or_initialize_by(name: yaml_feature["name"])
-  feature.update!(feature_image: yaml_feature["feature_image"], position: yaml_feature["position"])
+  feature.update!(feature_image: yaml_feature["feature_image"], position: yaml_feature["position"], furigana: yaml_feature["furigana"])
 end
 
 categories = YAML.load_file(Rails.root.join("db", "seeds", "categories.yml"))
