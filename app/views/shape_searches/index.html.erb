@@ -10,7 +10,7 @@
     <% end %>
     <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
       <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
-      <p><%= feature.furigana %></p>
+      <p class="whitespace-pre-line"><%= button_label(feature.furigana) %></p>
     <% end %>
   <% end %>
 
