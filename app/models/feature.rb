@@ -5,4 +5,5 @@ class Feature < ApplicationRecord
   validates :name, presence: true, uniqueness: true
   validates :feature_image, presence: true, uniqueness: true
   validates :position, presence: true, uniqueness: true
+  validates :furigana, presence: true
 end
