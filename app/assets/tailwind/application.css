@@ -3,4 +3,13 @@
 @theme {
   --color-ink: #34355A;
   --color-peach: #FFE0D2;
+  --color-ink-soft: #5A5B7A;
+  --color-coral: #E0503A;
+  --color-coral-dark: #B23A28;
+  --color-coral-light: #F2A08E;
+  --color-peach-deep: #FFD0BE;
+
+  --shadow-pop-peach: 0 4px 0 var(--color-peach);
+  --shadow-pop-deep: 0 5px 0 var(--color-peach-deep);
+  --shadow-pressed: 0 1px 0 var(--color-coral-dark);
 }
