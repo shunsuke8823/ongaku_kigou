@@ -1,33 +1,38 @@
-<% @features.each do |feature| %>
-  <% if @selected_feature_ids.include?(feature.id) %>
-    <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-  <% else %>
-    <% next_feature_ids = @selected_feature_ids + [feature.id] %>
-  <% end %>
-  <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
-    <%= image_tag "features/#{feature.feature_image}", alt: "" %>
-    <p><%= feature.name %></p>
-  <% end %>
-<% end %>
-
-<p>えらんだ かたち</p>
-<p>もう いちど おすと はずれるよ</p>
-<% if @selected_feature_ids.any? %>
-  <% @selected_features.each do |feature| %>
-    <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-    <%= feature.name %>
-    <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.name}を はずす" } do %>
-      <span aria-hidden="true">×</span>
+<div class="text-ink">
+  <h1 class="text-[28px] font-black">かたちで さがす</h1>
+  <p class="mt-1.5 leading-relaxed font-bold">きごうの なかに ある かたちを タップしてね。<br>いくつ えらんでも いいよ。</p>
+  
+  <% @features.each do |feature| %>
+    <% if @selected_feature_ids.include?(feature.id) %>
+      <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+    <% else %>
+      <% next_feature_ids = @selected_feature_ids + [feature.id] %>
+    <% end %>
+    <%= link_to shape_searches_path(feature_ids: next_feature_ids) do %>
+      <%= image_tag "features/#{feature.feature_image}", alt: "" %>
+      <p><%= feature.name %></p>
     <% end %>
   <% end %>
-<% else %>
-  <p>まだ えらんで いないよ</p>
-<% end %>
 
-<% if @selected_feature_ids.any? %>
-  <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
-  <% @found_symbols.each do |musical_symbol| %>
-    <%= image_tag "musical_symbols/#{musical_symbol.symbol_image}", alt: "" %>
-    <p><%= musical_symbol.name %></p>
+  <p>えらんだ かたち</p>
+  <p>もう いちど おすと はずれるよ</p>
+  <% if @selected_feature_ids.any? %>
+    <% @selected_features.each do |feature| %>
+      <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+      <%= feature.name %>
+      <%= link_to shape_searches_path(feature_ids: next_feature_ids), aria: { label: "#{feature.name}を はずす" } do %>
+        <span aria-hidden="true">×</span>
+      <% end %>
+    <% end %>
+  <% else %>
+    <p>まだ えらんで いないよ</p>
   <% end %>
-<% end %>
+
+  <% if @selected_feature_ids.any? %>
+    <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
+    <% @found_symbols.each do |musical_symbol| %>
+      <%= image_tag "musical_symbols/#{musical_symbol.symbol_image}", alt: "" %>
+      <p><%= musical_symbol.name %></p>
+    <% end %>
+  <% end %>
+</div>
