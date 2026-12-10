@@ -18,7 +18,11 @@
         ) %>">
           <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
         </span>
-        <p class="whitespace-pre-line text-center text-[13px] font-bold leading-snug"><%= button_label(feature.furigana) %></p>
+        <p class="<%= class_names(
+          "whitespace-pre-line text-center text-[13px] leading-snug rounded-lg px-1 py-0.5 mt-1",
+          "text-ink font-bold": !selected,
+          "bg-ink text-white font-black": selected
+        ) %>"><%= button_label(feature.furigana) %></p>
       <% end %>
     <% end %>
   </div>
