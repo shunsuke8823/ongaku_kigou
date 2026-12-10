@@ -6,6 +6,13 @@ class MusicalSymbol < ApplicationRecord
   has_many :symbol_sources, dependent: :destroy
   has_many :sources, through: :symbol_sources
 
+  scope :with_all_features, ->(feature_ids) {
+    joins(:features)
+    .where(features: { id: feature_ids })
+    .group("musical_symbols.id")
+    .having("COUNT(*) = ?", feature_ids.count)
+  }
+
   validates :name, presence: true, uniqueness: true
   validates :furigana, presence: true
   validates :symbol_image, presence: true

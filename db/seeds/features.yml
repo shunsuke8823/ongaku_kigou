@@ -2,30 +2,40 @@
 - name: 点
   feature_image: dot.svg
   position: 1
+  furigana: てん
 - name: たて線
   feature_image: vertical_line.svg
   position: 2
+  furigana: たてせん
 - name: よこ線
   feature_image: horizontal_line.svg
   position: 3
+  furigana: よこせん
 - name: ななめ線
   feature_image: diagonal_line.svg
   position: 4
+  furigana: ななめせん
 - name: まがった線
   feature_image: curve.svg
   position: 5
+  furigana: まがったせん
 - name: 丸
   feature_image: circle.svg
   position: 6
+  furigana: まる
 - name: 四角
   feature_image: square.svg
   position: 7
+  furigana: しかく
 - name: 数字
   feature_image: number.svg
   position: 8
+  furigana: すうじ
 - name: みじかい文字
   feature_image: short_characters.svg
   position: 9
+  furigana: みじかいもじ
 - name: ながい文字
   feature_image: long_characters.svg
   position: 10
+  furigana: ながいもじ
