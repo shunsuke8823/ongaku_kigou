@@ -4,13 +4,18 @@
 
   <div class="grid grid-cols-5 gap-x-1 gap-y-3.5">
     <% @features.each do |feature| %>
-      <% if @selected_feature_ids.include?(feature.id) %>
+      <% selected = @selected_feature_ids.include?(feature.id) %>
+      <% if selected %>
         <% next_feature_ids = @selected_feature_ids - [feature.id] %>
       <% else %>
         <% next_feature_ids = @selected_feature_ids + [feature.id] %>
       <% end %>
       <%= link_to shape_searches_path(feature_ids: next_feature_ids), class: "flex flex-col items-center gap-1.5 pt-1" do %>
-        <span class="flex justify-center items-center size-14.5 rounded-full border-[3px] border-peach-deep bg-white text-coral shadow-pop-deep">
+        <span class="<%= class_names(
+          "flex justify-center items-center size-14.5 rounded-full border-[3px]",
+          "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
+          "border-coral-dark bg-coral text-white shadow-pressed translate-y-1": selected
+        ) %>">
           <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
         </span>
         <p class="whitespace-pre-line text-center text-[13px] font-bold leading-snug"><%= button_label(feature.furigana) %></p>
