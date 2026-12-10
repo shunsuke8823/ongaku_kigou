@@ -1,0 +1,8 @@
+<%= link_to "#", class: "relative flex min-h-30 flex-col items-center gap-1 rounded-[20px] border-2 border-peach bg-white px-1 pt-3 pb-2.5 shadow-pop-peach" do %>
+  <div class="flex h-16 items-center justify-center">
+    <%= inline_svg_tag "musical_symbols/#{musical_symbol.symbol_image}",
+        class: "max-h-14 w-auto",
+        aria_hidden: true %>
+  </div>
+  <p class="text-sm font-black leading-tight"><%= musical_symbol.name %></p>
+<% end %>

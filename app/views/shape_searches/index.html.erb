@@ -57,10 +57,11 @@
   </div>
 
   <% if @selected_feature_ids.any? %>
-    <p><%= "これかな？ #{@found_symbols.length}こ みつかったよ" %></p>
-    <% @found_symbols.each do |musical_symbol| %>
-      <%= inline_svg_tag "musical_symbols/#{musical_symbol.symbol_image}", aria_hidden: true %>
-      <p><%= musical_symbol.name %></p>
-    <% end %>
+    <p class="text-xl font-black">これかな？ <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ みつかったよ</p>
+    <div class="grid grid-cols-3 gap-2.5">
+      <% @found_symbols.each do |musical_symbol| %>
+        <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+      <% end %>
+    </div>
   <% end %>
 </div>
