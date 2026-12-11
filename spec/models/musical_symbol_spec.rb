@@ -52,4 +52,36 @@ RSpec.describe MusicalSymbol, type: :model do
       end
     end
   end
+
+  describe ".with_all_features" do
+    let!(:musical_symbol_one) { create(:musical_symbol, name: "one") }
+    let!(:musical_symbol_two) { create(:musical_symbol, name: "two") }
+    let!(:feature_one) { create(:feature, name: "one", feature_image: "one") }
+    let!(:feature_two) { create(:feature, name: "two", feature_image: "two", position: 2) }
+    let!(:feature_three) { create(:feature, name: "three", feature_image: "three", position: 3) }
+
+    before do
+      musical_symbol_three = create(:musical_symbol, name: "three")
+      create(:symbol_feature, musical_symbol: musical_symbol_one, feature: feature_one)
+      create(:symbol_feature, musical_symbol: musical_symbol_one, feature: feature_two)
+      create(:symbol_feature, musical_symbol: musical_symbol_two, feature: feature_one)
+      create(:symbol_feature, musical_symbol: musical_symbol_two, feature: feature_three)
+      create(:symbol_feature, musical_symbol: musical_symbol_three, feature: feature_two)
+    end
+
+    it "特徴1を選ぶと、記号1と記号2だけが出る" do
+      found_symbols = described_class.with_all_features([ feature_one.id ])
+      expect(found_symbols).to contain_exactly(musical_symbol_one, musical_symbol_two)
+    end
+
+    it "特徴1と特徴2を選ぶと、記号1だけが、重ならずに出る" do
+      found_symbols = described_class.with_all_features([ feature_one.id, feature_two.id ])
+      expect(found_symbols).to contain_exactly(musical_symbol_one)
+    end
+
+    it "特徴2と特徴3を選ぶと、当てはまる記号がない" do
+      found_symbols = described_class.with_all_features([ feature_two.id, feature_three.id ])
+      expect(found_symbols).to be_empty
+    end
+  end
 end
