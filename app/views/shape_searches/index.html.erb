@@ -4,68 +4,70 @@
     <p class="mt-1.5 leading-relaxed font-bold">きごうの なかに ある かたちを タップしてね。<br>いくつ えらんでも いいよ。</p>
   </div>
 
-  <div class="grid grid-cols-5 gap-x-1 gap-y-3.5">
-    <% @features.each do |feature| %>
-      <% selected = @selected_feature_ids.include?(feature.id) %>
-      <% if selected %>
-        <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-      <% else %>
-        <% next_feature_ids = @selected_feature_ids + [feature.id] %>
-      <% end %>
-      <%= link_to shape_searches_path(feature_ids: next_feature_ids), class: "flex flex-col items-center gap-1.5 pt-1" do %>
-        <span class="<%= class_names(
-          "relative flex justify-center items-center size-14.5 rounded-full border-3",
-          "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
-          "border-coral-dark bg-coral text-white shadow-pressed translate-y-1": selected
-        ) %>">
-          <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
-          <% if selected %>
-            <span class="absolute -top-1.5 -right-1.5 flex justify-center items-center size-6 rounded-full border-2 border-white bg-ink">
-              <%= inline_svg_tag "icons/check.svg", aria_hidden: true, class: "size-3.5" %>
-            </span>
-            <span class="sr-only">えらんでいる</span>
-          <% end %>
-        </span>
-        <p class="<%= class_names(
-          "whitespace-pre-line text-center text-[13px] leading-snug rounded-lg px-1 py-0.5 mt-1",
-          "text-ink font-bold": !selected,
-          "bg-ink text-white font-black": selected
-        ) %>"><%= button_label(feature.furigana) %></p>
-      <% end %>
-    <% end %>
-  </div>
-
-  <div class="flex flex-col gap-2 rounded-[20px] border-3 border-dashed border-coral-light bg-white p-3">
-    <div class="flex justify-between items-baseline">
-      <p class="text-sm text-coral-dark font-black">えらんだ かたち</p>
-      <p class="text-xs text-ink-soft font-bold">もう いちど おすと はずれるよ</p>
-    </div>
-    <% if @selected_feature_ids.any? %>
-      <div class="flex flex-wrap gap-2">
-        <% @selected_features.each do |feature| %>
+  <%= turbo_frame_tag "shape_search", data: { turbo_action: "advance" }, class: "flex flex-col gap-5" do %>
+    <div class="grid grid-cols-5 gap-x-1 gap-y-3.5">
+      <% @features.each do |feature| %>
+        <% selected = @selected_feature_ids.include?(feature.id) %>
+        <% if selected %>
           <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-          <%= link_to shape_searches_path(feature_ids: next_feature_ids),
-                class: "flex items-center gap-1.5 min-h-11 rounded-full bg-coral text-white font-black pl-3.5 pr-2.5",
-                aria: { label: "#{feature.furigana}を はずす" } do %>
-            <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-8" %>
-            <%= feature.furigana %>
-            <span class="flex justify-center items-center size-6 rounded-full bg-white text-coral" aria-hidden="true">×</span>
-          <% end %>
+        <% else %>
+          <% next_feature_ids = @selected_feature_ids + [feature.id] %>
         <% end %>
-      </div>
-    <% else %>
-      <p class="text-[15px] text-ink-soft font-bold">まだ えらんで いないよ</p>
-    <% end %>
-  </div>
-
-  <% if @selected_feature_ids.any? %>
-    <div class="flex flex-col gap-3">
-      <p class="text-xl font-black">これかな？ <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ みつかったよ</p>
-      <div class="grid grid-cols-3 gap-2.5">
-        <% @found_symbols.each do |musical_symbol| %>
-          <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+        <%= link_to shape_searches_path(feature_ids: next_feature_ids), class: "flex flex-col items-center gap-1.5 pt-1" do %>
+          <span class="<%= class_names(
+            "relative flex justify-center items-center size-14.5 rounded-full border-3",
+            "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
+            "border-coral-dark bg-coral text-white shadow-pressed translate-y-1": selected
+          ) %>">
+            <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
+            <% if selected %>
+              <span class="absolute -top-1.5 -right-1.5 flex justify-center items-center size-6 rounded-full border-2 border-white bg-ink">
+                <%= inline_svg_tag "icons/check.svg", aria_hidden: true, class: "size-3.5" %>
+              </span>
+              <span class="sr-only">えらんでいる</span>
+            <% end %>
+          </span>
+          <p class="<%= class_names(
+            "whitespace-pre-line text-center text-[13px] leading-snug rounded-lg px-1 py-0.5 mt-1",
+            "text-ink font-bold": !selected,
+            "bg-ink text-white font-black": selected
+          ) %>"><%= button_label(feature.furigana) %></p>
         <% end %>
-      </div>
+      <% end %>
     </div>
+
+    <div class="flex flex-col gap-2 rounded-[20px] border-3 border-dashed border-coral-light bg-white p-3">
+      <div class="flex justify-between items-baseline">
+        <p class="text-sm text-coral-dark font-black">えらんだ かたち</p>
+        <p class="text-xs text-ink-soft font-bold">もう いちど おすと はずれるよ</p>
+      </div>
+      <% if @selected_feature_ids.any? %>
+        <div class="flex flex-wrap gap-2">
+          <% @selected_features.each do |feature| %>
+            <% next_feature_ids = @selected_feature_ids - [feature.id] %>
+            <%= link_to shape_searches_path(feature_ids: next_feature_ids),
+                  class: "flex items-center gap-1.5 min-h-11 rounded-full bg-coral text-white font-black pl-3.5 pr-2.5",
+                  aria: { label: "#{feature.furigana}を はずす" } do %>
+              <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-8" %>
+              <%= feature.furigana %>
+              <span class="flex justify-center items-center size-6 rounded-full bg-white text-coral" aria-hidden="true">×</span>
+            <% end %>
+          <% end %>
+        </div>
+      <% else %>
+        <p class="text-[15px] text-ink-soft font-bold">まだ えらんで いないよ</p>
+      <% end %>
+    </div>
+
+    <% if @selected_feature_ids.any? %>
+      <div class="flex flex-col gap-3">
+        <p class="text-xl font-black">これかな？ <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ みつかったよ</p>
+        <div class="grid grid-cols-3 gap-2.5">
+          <% @found_symbols.each do |musical_symbol| %>
+            <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+          <% end %>
+        </div>
+      </div>
+    <% end %>
   <% end %>
 </div>
