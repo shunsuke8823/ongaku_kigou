@@ -8,6 +8,9 @@
   --color-coral-dark: #B23A28;
   --color-coral-light: #F2A08E;
   --color-peach-deep: #FFD0BE;
+  --color-mint: #2E9C83;
+  --color-mint-dark: #1E6E5C;
+  --color-mint-light: #E3F6EF;
 
   --shadow-pop-peach: 0 4px 0 var(--color-peach);
   --shadow-pop-deep: 0 5px 0 var(--color-peach-deep);

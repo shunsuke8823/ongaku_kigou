@@ -60,14 +60,30 @@
     </div>
 
     <% if @selected_feature_ids.any? %>
-      <div class="flex flex-col gap-3">
-        <p class="text-xl font-black">これかな？ <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ みつかったよ</p>
-        <div class="grid grid-cols-3 gap-2.5">
-          <% @found_symbols.each do |musical_symbol| %>
-            <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
-          <% end %>
+      <% if @found_symbols.blank? %>
+        <% last_id = @selected_feature_ids.last %>
+        <% last_feature = @selected_features.find { |feature| feature.id == last_id } %>
+        <div class="flex flex-col items-center gap-3 bg-white border-2 border-peach rounded-3xl px-4 py-5">
+          <p class="text-[22px] font-black">みつからなかったよ！</p>
+          <p class="text-[15px] font-bold">かたちを へらして みよう</p>
+          <div class="grid grid-cols-2 gap-2.5 w-full text-center">
+            <%= link_to "#{ last_feature.furigana }を はずす",
+                  shape_searches_path(feature_ids: @selected_feature_ids - [ last_id ] ),
+                  class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-coral text-base text-white font-black break-keep" %>
+            <%= link_to "いちらんを みる", "#",
+                  class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-mint-light text-base text-mint-dark font-black border-3 border-mint break-keep" %>
+          </div>
         </div>
-      </div>
+      <% else %>
+        <div class="flex flex-col gap-3">
+          <p class="text-xl font-black">これかな？ <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ みつかったよ</p>
+          <div class="grid grid-cols-3 gap-2.5">
+            <% @found_symbols.each do |musical_symbol| %>
+              <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+            <% end %>
+          </div>
+        </div>
+      <% end %>
     <% end %>
   <% end %>
 </div>
