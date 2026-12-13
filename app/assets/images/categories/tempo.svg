@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="速度記号">
+  <title>速度記号</title>
+<g transform="translate(-24 12) scale(0.85)">
+  <g >
+    <ellipse cx="70" cy="118" rx="13" ry="9" transform="rotate(-20 70 118)" fill="currentColor"/>
+    <line x1="81.5" y1="115" x2="81.5" y2="40" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+</g>
+  <text x="126" y="116" font-family="'Times New Roman', Times, 'Noto Serif', serif" font-size="46" text-anchor="middle" fill="currentColor" >= 120</text>
+</svg>

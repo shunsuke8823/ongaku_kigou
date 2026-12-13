@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="音符">
+  <title>音符</title>
+<g >
+    <ellipse cx="62" cy="118" rx="13" ry="9" transform="rotate(-20 62 118)" fill="currentColor"/>
+    <line x1="73.5" y1="115" x2="73.5" y2="32" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g >
+    <ellipse cx="124" cy="118" rx="13" ry="9" transform="rotate(-20 124 118)" fill="currentColor"/>
+    <line x1="135.5" y1="115" x2="135.5" y2="32" stroke="currentColor" stroke-width="3.5"/>
+    <path d="M 133.8 32 C 133.8 48, 161.5 56, 154.5 86 C 153.5 66, 142.5 58, 133.8 57 Z" fill="currentColor"/>
+  </g>
+</svg>

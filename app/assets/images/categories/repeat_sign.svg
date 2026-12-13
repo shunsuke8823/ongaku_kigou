@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="反復記号">
+  <title>反復記号</title>
+<line x1="24" y1="40" x2="160" y2="40" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="24" y1="60" x2="160" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="24" y1="80" x2="160" y2="80" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="24" y1="100" x2="160" y2="100" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="24" y1="120" x2="160" y2="120" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <circle cx="112" cy="70" r="6" fill="currentColor"/>
+  <circle cx="112" cy="90" r="6" fill="currentColor"/>
+  <rect x="127" y="40" width="4" height="80" fill="currentColor"/>
+  <rect x="140" y="40" width="14" height="80" fill="currentColor"/>
+</svg>

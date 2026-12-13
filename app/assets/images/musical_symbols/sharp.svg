@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="シャープ">
+  <title>シャープ</title>
+<line x1="89" y1="28" x2="89" y2="140" stroke="currentColor" stroke-width="4"/>
+  <line x1="111" y1="20" x2="111" y2="132" stroke="currentColor" stroke-width="4"/>
+  <polygon points="72.0,68.19999999999999 128.0,58.199999999999996 128.0,68.19999999999999 72.0,78.19999999999999" fill="currentColor"/>
+  <polygon points="72.0,109.0 128.0,99.0 128.0,109.0 72.0,119.0" fill="currentColor"/>
+</svg>

@@ -1,0 +1,157 @@
+# 音楽記号（musical_symbols）最初に入れる10個
+# categories / features：categories.yml・features.yml の name で指定する
+# sources：sources.yml の title と、その資料のページ（page）を組で指定する
+- name: ト音記号
+  furigana: とおんきごう
+  symbol_image: treble_clef.svg
+  official_meaning: 高い音の楽譜に書かれる。右手のパートでよく使う
+  child_meaning: 高い音のがくふだよ、のしるし。おもに右手でひくよ
+  playing_point: 下から2本目の線がソの音。うずまきがはじまる線をおぼえよう
+  categories:
+    - 音部記号
+  features:
+    - たて線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 40
+    - title: いちばん親切な音楽記号用語事典
+      page: 14
+- name: 4分音符
+  furigana: しぶおんぷ
+  symbol_image: quarter_note.svg
+  official_meaning: 1拍分の長さの音（4分の○拍子のとき）
+  child_meaning: 黒い玉にぼうがついた音符(おんぷ)。『タン』と1つ数える長さ
+  playing_point: 『タン・タン・タン・タン』と手をたたいて、同じはやさでひけるようにしよう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 22
+    - title: いちばん親切な音楽記号用語事典
+      page: 24
+- name: 全休符
+  furigana: ぜんきゅうふ
+  symbol_image: whole_rest.svg
+  official_meaning: 1小節まるごと休む（4分の4拍子なら4拍分）
+  child_meaning: 1しょうせつまるごとお休み。線にぶらさがった四角
+  playing_point: ゆびは休んでも、頭の中で『いち・に・さん・し』と数えつづけよう
+  categories:
+    - 休符
+  features:
+    - 四角
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 28
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: シャープ
+  furigana: しゃーぷ
+  symbol_image: sharp.svg
+  official_meaning: 音を半音（すぐとなりの鍵盤）上げる
+  child_meaning: 音を半音上げるしるし。すぐ右どなりのけんばんをひくよ
+  playing_point: 黒いけんばんになることが多いよ。同じしょうせつの中なら、あとの同じ音もシャープのまま
+  categories:
+    - 変化記号
+  features:
+    - たて線
+    - よこ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 54
+    - title: いちばん親切な音楽記号用語事典
+      page: 55
+- name: 4分の4拍子
+  furigana: よんぶんのよんびょうし
+  symbol_image: four_four.svg
+  official_meaning: 1小節に4分音符が4つ入る
+  child_meaning: 1しょうせつに『タン』が4つ入るリズム。Cと書くこともあるよ
+  playing_point: 『いち・に・さん・し』。1はく目を少しだいじにひこう
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 43
+    - title: いちばん親切な音楽記号用語事典
+      page: 49
+- name: ピアノ
+  furigana: ぴあの
+  symbol_image: piano.svg
+  official_meaning: 弱く
+  child_meaning: 小さな音で
+  playing_point: ゆびを高く上げすぎず、やさしくおさえよう
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 64
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: フォルテ
+  furigana: ふぉるて
+  symbol_image: forte.svg
+  official_meaning: 強く
+  child_meaning: 大きな音で
+  playing_point: うでのおもさをのせて、しっかりおさえよう。たたきつけないでね
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 60
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: スタッカート
+  furigana: すたっかーと
+  symbol_image: staccato.svg
+  official_meaning: 音を短く切って弾く
+  child_meaning: 音をみじかく切ってね、のしるし
+  playing_point: ボールがはねるように、ポンッとゆびをはなそう
+  categories:
+    - 奏法記号
+  features:
+    - 点
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 113
+    - title: いちばん親切な音楽記号用語事典
+      page: 111
+- name: アクセント
+  furigana: あくせんと
+  symbol_image: accent.svg
+  official_meaning: その音を目立たせて強く弾く
+  child_meaning: この音だけ目立たせて！のしるし
+  playing_point: その音だけ少し強く。まわりの音まで大きくならないように
+  categories:
+    - 奏法記号
+  features:
+    - ななめ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 112
+    - title: いちばん親切な音楽記号用語事典
+      page: 108
+- name: レガート
+  furigana: れがーと
+  symbol_image: legato.svg
+  official_meaning: 音と音の間を切らずに、なめらかにつなげて弾く
+  child_meaning: 音と音をすきまなく、なめらかにつなげてひいてね、のしるし
+  playing_point: ゆびからゆびへバトンをわたすように、つぎの音をおさえてから前の音をはなそう。スタッカートと聞きくらべてみよう
+  categories:
+    - 奏法記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 143
+    - title: いちばん親切な音楽記号用語事典
+      page: 115
