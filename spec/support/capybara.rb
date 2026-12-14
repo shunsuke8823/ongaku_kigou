@@ -7,7 +7,13 @@ RSpec.configure do |config|
       Capybara.app_host = "http://#{IPSocket.getaddress(Socket.gethostname)}"
       driven_by :selenium, using: :headless_chrome, options: { browser: :remote, url: url }
     else
-      driven_by :selenium, using: :headless_chrome
+      driven_by :selenium, using: :headless_chrome do |options|
+        chrome_path = ENV.fetch("CHROME_PATH", nil)
+        if chrome_path
+          options.binary = chrome_path
+          options.add_argument("--no-sandbox")
+        end
+      end
     end
   end
 end
