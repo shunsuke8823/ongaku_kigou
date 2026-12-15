@@ -1,5 +1,12 @@
-<div>
-  <h1 class="font-bold text-4xl">MusicalSymbols#show</h1>
-  <p>Find me in app/views/musical_symbols/show.html.erb</p>
-  <%= @musical_symbol.name %>
+<div class="flex flex-col gap-4.5 text-ink">
+  <div class="flex flex-col items-center gap-3 bg-white rounded-[28px] shadow-pop-deep pt-5.5 pb-4.5 px-4">
+    <div class="flex items-center justify-center w-45 h-40 rounded-3xl bg-blush">
+      <%= inline_svg_tag "musical_symbols/#{@musical_symbol.symbol_image}", class: "max-h-32", aria_hidden: true %>
+    </div>
+    <h1 class="flex items-end text-3xl font-black min-h-12 [ruby-align:center]">
+      <%= name_with_furigana(@musical_symbol.name, @musical_symbol.furigana, rt_class: "text-[13px]") %>
+    </h1>
+    <p class="text-sm text-ink-soft font-bold [ruby-align:center]"><%= safe_join(
+      @musical_symbol.categories.map { |category| name_with_furigana(category.name, category.furigana, rt_class: "text-[10px]") }, "・") %>の なかま</p>
+  </div>
 </div>
