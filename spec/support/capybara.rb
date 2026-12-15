@@ -1,6 +1,7 @@
 RSpec.configure do |config|
   config.before(:each, type: :system) do
     url = ENV.fetch("SELENIUM_CHROME_URL", nil)
+    Capybara.enable_aria_label = true
 
     if url
       Capybara.server_host = "0.0.0.0"
