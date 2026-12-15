@@ -11,6 +11,8 @@
   --color-mint: #2E9C83;
   --color-mint-dark: #1E6E5C;
   --color-mint-light: #E3F6EF;
+  --color-blush: #FFF1EB;
+  --color-mist: #D6D7EA;
 
   --shadow-pop-peach: 0 4px 0 var(--color-peach);
   --shadow-pop-deep: 0 5px 0 var(--color-peach-deep);
