@@ -43,4 +43,30 @@ RSpec.describe "MusicalSymbols", type: :request do
       expect(response.body).to include("</ruby>・<ruby>")
     end
   end
+
+  describe "もどるリンク" do
+    context "同じサイトのページから来た場合" do
+      it "前のページにもどる" do
+        get musical_symbol_path(musical_symbol_one),
+            headers: { "Referer" => "http://www.example.com/shape_searches?ids%5B%5D=3" }
+        expect(response.body).to have_link("← もどる", href: "http://www.example.com/shape_searches?ids%5B%5D=3")
+      end
+    end
+
+    context "ほかのサイトから来た場合" do
+      it "トップにもどる" do
+        get musical_symbol_path(musical_symbol_one),
+            headers: { "Referer" => "https://other.example.org/" }
+        expect(response.body).to have_link("← もどる", href: root_path)
+      end
+    end
+
+    context "URLの形になっていないReferrerの場合" do
+      it "トップにもどる" do
+        get musical_symbol_path(musical_symbol_one),
+            headers: { "Referer" => "httpsお試し://www.example.com/shape_searches?ids%5B%5D=3" }
+        expect(response.body).to have_link("← もどる", href: root_path)
+      end
+    end
+  end
 end
