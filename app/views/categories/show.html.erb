@@ -1,4 +1,12 @@
-<div>
-  <h1 class="font-bold text-4xl">Categories#show</h1>
-  <p>Find me in app/views/categories/show.html.erb</p>
+<div class="flex flex-col gap-4.5 text-ink">
+  <%= link_to "← もどる", categories_path, class: "self-start rounded-full bg-ink text-white text-[15px] font-black px-4 py-3" %>
+  <div>
+    <h1 class="flex items-end min-h-12 text-[28px] font-black"><%= name_with_furigana(@category.name, @category.furigana, rt_class: "text-xs") %></h1>
+    <p class="text-base font-bold mt-1.5"><%= @musical_symbols.length %>この きごうが あるよ</p>
+  </div>
+  <div class="grid grid-cols-3 gap-2.5">
+    <% @musical_symbols.each do |musical_symbol| %>
+      <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+    <% end %>
+  </div>
 </div>

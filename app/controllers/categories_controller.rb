@@ -4,5 +4,7 @@ class CategoriesController < ApplicationController
   end
 
   def show
+    @category = Category.find(params[:id])
+    @musical_symbols = @category.musical_symbols.order(:id)
   end
 end
