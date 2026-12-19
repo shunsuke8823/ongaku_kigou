@@ -84,4 +84,46 @@ RSpec.describe MusicalSymbol, type: :model do
       expect(found_symbols).to be_empty
     end
   end
+
+  describe ".search_by_name" do
+    let!(:staccato) { create(:musical_symbol) }
+    let!(:zenkyu) { create(:musical_symbol, name: "全休符", furigana: "ぜんきゅうふ") }
+    let!(:with_dot) { create(:musical_symbol, name: "ア・イ", furigana: "あ・い") }
+    let!(:with_vu) { create(:musical_symbol, name: "ゔぃ記号", furigana: "ゔぃきごう") }
+
+    it "ひらがなの途中までで、ふりがなに部分一致する" do
+      expect(described_class.search_by_name("すたっ")).to contain_exactly(staccato)
+    end
+
+    it "カタカナの途中までで、ふりがなに部分一致する" do
+      expect(described_class.search_by_name("ゼンキュ")).to contain_exactly(zenkyu)
+    end
+
+    it "漢字の途中までで、名前に部分一致する" do
+      expect(described_class.search_by_name("全休")).to contain_exactly(zenkyu)
+    end
+
+    it "・が無くても、・あり記号に一致する" do
+      expect(described_class.search_by_name("あい")).to contain_exactly(with_dot)
+    end
+
+    it "カタカナやスペースありでも、・あり記号に一致する", :aggregate_failures do
+      expect(described_class.search_by_name("ア・イ")).to contain_exactly(with_dot)
+      expect(described_class.search_by_name("あ い")).to contain_exactly(with_dot)
+    end
+
+    it "ヴが入っていても、ふりがなに部分一致する" do
+      expect(described_class.search_by_name("ヴィ")).to contain_exactly(with_vu)
+    end
+
+    it "空の値やnilが入っていたら、一致しない", :aggregate_failures do
+      expect(described_class.search_by_name("")).to be_empty
+      expect(described_class.search_by_name(nil)).to be_empty
+    end
+
+    it "%や_が入っていたら、一致しない", :aggregate_failures do
+      expect(described_class.search_by_name("%")).to be_empty
+      expect(described_class.search_by_name("_")).to be_empty
+    end
+  end
 end
