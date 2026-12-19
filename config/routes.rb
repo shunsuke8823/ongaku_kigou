@@ -1,6 +1,7 @@
 Rails.application.routes.draw do
   root "static_pages#top"
   resources :shape_searches, only: [ :index ]
+  resources :name_searches, only: [ :index ]
   resources :musical_symbols, only: [ :show ]
   resources :categories, only: [ :index, :show ]
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
