@@ -1,4 +1,34 @@
 <div class="flex flex-col gap-5 text-ink">
   <h1 class="text-[28px] font-black">なまえで さがす</h1>
   <%= render "name_searches/form", query: @query %>
+
+  <% if @query.blank? %>
+    <div class="flex flex-col gap-2.5 rounded-3xl bg-white p-4">
+      <p class="font-black">たとえば こんな なまえ</p>
+      <div class="flex flex-wrap gap-2">
+        <% %w[すたっかーと ふぉるて しゃーぷ].each do |word| %>
+          <%= link_to word, name_searches_path(q: word),
+                class: "inline-flex items-center min-h-11 rounded-full border-2 border-coral-light bg-blush px-4 font-bold" %>
+        <% end %>
+      </div>
+    </div>
+  <% elsif @found_symbols.present? %>
+    <h2 class="text-xl font-black">みつかった きごう <span class="text-[28px] text-coral"><%= @found_symbols.length %></span>こ</h2>
+    <div class="grid grid-cols-3 gap-2.5">
+      <% @found_symbols.each do |musical_symbol| %>
+        <%= render "musical_symbols/symbol_card", musical_symbol: musical_symbol %>
+      <% end %>
+    </div>
+  <% else %>
+    <div class="flex flex-col items-center gap-3 bg-white border-2 border-peach rounded-3xl px-4 py-5">
+      <p class="text-[22px] font-black">みつからなかったよ！</p>
+      <p class="text-center leading-relaxed text-[15px] font-bold">なまえが わからない ときは<br>かたちで さがして みよう</p>
+      <div class="grid grid-cols-2 gap-2.5 w-full text-center">
+        <%= link_to "かたちで さがす", shape_searches_path,
+              class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-coral text-base text-white font-black break-keep" %>
+        <%= link_to "いちらんを みる", categories_path,
+              class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-mint-light text-base text-mint-dark font-black border-3 border-mint break-keep" %>
+      </div>
+    </div>
+  <% end %>
 </div>
