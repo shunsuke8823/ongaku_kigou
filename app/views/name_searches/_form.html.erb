@@ -1,5 +1,5 @@
 <%= form_with url: name_searches_path, method: :get, class: "flex flex-col gap-2" do |form| %>
-  <%= form.label :q, explanation, class: "text-[15px] font-bold" %>
+  <%= form.label :q, explanation, class: label_class %>
   <div class="flex gap-2">
     <%= form.search_field :q, value: query, placeholder: "れい：すたっかーと", autocomplete: "off", enterkeyhint: "search", maxlength: 30,
         class: "min-h-14 min-w-0 flex-1 rounded-[18px] border-[3px] border-ink bg-white px-3.5 text-xl" %>
