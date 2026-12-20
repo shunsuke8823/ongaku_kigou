@@ -26,4 +26,11 @@
   <div class="bg-white border-2 border-peach rounded-3xl p-4">
     <%= render "name_searches/form", query: "", explanation: "なまえで さがす", label_class: "text-lg font-black" %>
   </div>
+
+  <%= link_to "ぜんぶの きごうを みる", categories_path,
+        class: [
+          "flex justify-center items-center",
+          "text-mint-dark text-xl font-black",
+          "min-h-16 bg-mint-light border-3 border-mint rounded-3xl"
+        ] %>
 </div>
