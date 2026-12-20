@@ -1,0 +1,22 @@
+<div class="flex flex-col gap-4.5">
+  <div>
+    <h1 class="text-[28px] font-black">きごう いちらん</h1>
+    <p class="text-base font-bold mt-1.5">なかまごとに わかれて いるよ</p>
+  </div>
+  <div class="grid grid-cols-2 gap-3">
+    <% @categories.each do |category| %>
+      <%= link_to category_path(category),
+          class: "flex flex-col items-center gap-1.5 rounded-[22px] bg-white border-2 border-peach shadow-pop-peach px-2 pt-3.5 pb-3" do %>
+        <div class="flex h-14 items-center justify-center">
+          <%= inline_svg_tag "categories/#{category.category_image}",
+              class: "max-h-12 w-auto text-coral",
+              aria_hidden: true %>
+        </div>
+        <div class="flex items-end min-h-8 text-[17px] font-black [ruby-align:center]">
+          <%= name_with_furigana(category.name, category.furigana, rt_class: "text-[10px]") %>
+        </div>
+        <p class="text-[13px] font-bold text-ink-soft"><%= category.musical_symbols.size %>こ</p>
+      <% end %>
+    <% end %>
+  </div>
+</div>

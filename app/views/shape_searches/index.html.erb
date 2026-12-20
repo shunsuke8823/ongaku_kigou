@@ -1,6 +1,6 @@
 <% turbo_exempts_page_from_cache %>
 
-<div class="flex flex-col gap-5 text-ink">
+<div class="flex flex-col gap-5">
   <div>
     <h1 class="text-[28px] font-black">かたちで さがす</h1>
     <p class="mt-1.5 leading-relaxed font-bold">きごうの なかに ある かたちを タップしてね。<br>いくつ えらんでも いいよ。</p>
@@ -72,8 +72,9 @@
             <%= link_to "#{ last_feature.furigana }を はずす",
                   shape_searches_path(feature_ids: @selected_feature_ids - [ last_id ] ),
                   class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-coral text-base text-white font-black break-keep" %>
-            <%= link_to "いちらんを みる", "#",
-                  class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-mint-light text-base text-mint-dark font-black border-3 border-mint break-keep" %>
+            <%= link_to "いちらんを みる", categories_path,
+                  class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-mint-light text-base text-mint-dark font-black border-3 border-mint break-keep",
+                  data: { turbo_frame: "_top" } %>
           </div>
         </div>
       <% else %>

@@ -1,0 +1,25 @@
+<div class="flex flex-col gap-4.5">
+  <%= link_to "← もどる", back_path, class: "self-start rounded-full bg-ink text-white text-[15px] font-black px-4 py-3" %>
+  <div class="flex flex-col items-center gap-3 bg-white rounded-[28px] shadow-pop-deep pt-5.5 pb-4.5 px-4">
+    <div class="flex items-center justify-center w-45 h-40 rounded-3xl bg-blush">
+      <%= inline_svg_tag "musical_symbols/#{@musical_symbol.symbol_image}", class: "max-h-32", aria_hidden: true %>
+    </div>
+    <h1 class="flex items-end text-3xl font-black min-h-12 [ruby-align:center]">
+      <%= name_with_furigana(@musical_symbol.name, @musical_symbol.furigana, rt_class: "text-[13px]") %>
+    </h1>
+    <p class="text-sm text-ink-soft font-bold [ruby-align:center]"><%= safe_join(
+      @musical_symbol.categories.map { |category| name_with_furigana(category.name, category.furigana, rt_class: "text-[10px]") }, "・") %>の なかま</p>
+  </div>
+  <section class="flex flex-col gap-1.5 bg-white rounded-3xl px-4.5 py-4">
+    <h2 class="text-lg font-black text-coral-dark">どんな いみ？</h2>
+    <p class="text-[17px] font-bold leading-[1.7]"><%= @musical_symbol.child_meaning %></p>
+  </section>
+  <section class="flex flex-col gap-1.5 bg-white rounded-3xl px-4.5 py-4">
+    <h2 class="text-lg font-black text-mint-dark">ひきかたの ポイント</h2>
+    <p class="text-[17px] font-bold leading-[1.7]"><%= @musical_symbol.playing_point %></p>
+  </section>
+  <details class="bg-white border-dashed border-2 border-mist rounded-[18px] px-4">
+    <summary class="cursor-pointer text-sm font-bold text-ink-soft py-3">おうちの かたへ（せいしきな いみ）</summary>
+    <p class="text-base font-bold pb-3"><%= @musical_symbol.official_meaning %></p>
+  </details>
+</div>

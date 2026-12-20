@@ -37,3 +37,15 @@ Style/StringLiterals:
 RSpec/ContextWording:
   AllowedPatterns:
   - "場合$"
+
+# システムスペックではexpectを何個も書く
+# そのため、spec/systemのみ、it一つにexpect一つのルールから除外
+RSpec/MultipleExpectations:
+  Exclude:
+  - "spec/system/*"
+
+# システムスペック1回のテストの操作が多く、何行も記述する
+# そのため、spec/systemのみ、it一つは5行までルールから除外
+RSpec/ExampleLength:
+  Exclude:
+  - "spec/system/*"

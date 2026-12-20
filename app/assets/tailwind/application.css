@@ -1,6 +1,8 @@
 @import "tailwindcss";
 
 @theme {
+  --font-maru: "Zen Maru Gothic", sans-serif;
+
   --color-ink: #34355A;
   --color-peach: #FFE0D2;
   --color-ink-soft: #5A5B7A;
@@ -11,8 +13,12 @@
   --color-mint: #2E9C83;
   --color-mint-dark: #1E6E5C;
   --color-mint-light: #E3F6EF;
+  --color-blush: #FFF1EB;
+  --color-mist: #D6D7EA;
+  --color-cream: #FFF7EC;
 
   --shadow-pop-peach: 0 4px 0 var(--color-peach);
   --shadow-pop-deep: 0 5px 0 var(--color-peach-deep);
   --shadow-pressed: 0 1px 0 var(--color-coral-dark);
+  --shadow-pop-coral: 0 7px 0 var(--color-coral-dark);
 }
