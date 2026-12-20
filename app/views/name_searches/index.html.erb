@@ -1,6 +1,6 @@
-<div class="flex flex-col gap-5 text-ink">
+<div class="flex flex-col gap-5">
   <h1 class="text-[28px] font-black">なまえで さがす</h1>
-  <%= render "name_searches/form", query: @query %>
+  <%= render "name_searches/form", query: @query, explanation: "ひらがなでも カタカナでも さがせるよ", label_class: "text-[15px] font-bold" %>
 
   <% if @query.blank? %>
     <div class="flex flex-col gap-2.5 rounded-3xl bg-white p-4">
