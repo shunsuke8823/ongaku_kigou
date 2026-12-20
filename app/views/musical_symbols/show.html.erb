@@ -1,4 +1,4 @@
-<div class="flex flex-col gap-4.5 text-ink">
+<div class="flex flex-col gap-4.5">
   <%= link_to "← もどる", back_path, class: "self-start rounded-full bg-ink text-white text-[15px] font-black px-4 py-3" %>
   <div class="flex flex-col items-center gap-3 bg-white rounded-[28px] shadow-pop-deep pt-5.5 pb-4.5 px-4">
     <div class="flex items-center justify-center w-45 h-40 rounded-3xl bg-blush">
@@ -20,6 +20,6 @@
   </section>
   <details class="bg-white border-dashed border-2 border-mist rounded-[18px] px-4">
     <summary class="cursor-pointer text-sm font-bold text-ink-soft py-3">おうちの かたへ（せいしきな いみ）</summary>
-    <p class="text-base font-semibold pb-3"><%= @musical_symbol.official_meaning %></p>
+    <p class="text-base font-bold pb-3"><%= @musical_symbol.official_meaning %></p>
   </details>
 </div>
