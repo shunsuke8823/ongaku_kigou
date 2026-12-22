@@ -15,7 +15,7 @@
         <div class="flex items-end min-h-8 text-[17px] font-black [ruby-align:center]">
           <%= name_with_furigana(category.name, category.furigana, rt_class: "text-[10px]") %>
         </div>
-        <p class="text-[13px] font-bold text-ink-soft"><%= category.musical_symbols.size %>こ</p>
+        <p class="text-[13px] font-bold text-ink-soft"><%= @symbol_counts[category.id] || 0 %>こ</p>
       <% end %>
     <% end %>
   </div>
