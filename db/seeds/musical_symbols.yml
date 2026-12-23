@@ -317,3 +317,156 @@
       page: 31
     - title: いちばん親切な音楽記号用語事典
       page: 28
+- name: フラット
+  furigana: ふらっと
+  symbol_image: flat.svg
+  official_meaning: 音を半音（すぐとなりの鍵盤）下げる
+  child_meaning: 音を半音下げるしるし。すぐ左どなりのけんばんをひくよ
+  playing_point: 黒いけんばんになることが多いよ。同じしょうせつの中なら、あとの同じ音もフラットのまま
+  categories:
+    - 変化記号
+  features:
+    - たて線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 55
+    - title: いちばん親切な音楽記号用語事典
+      page: 55
+- name: ナチュラル
+  furigana: なちゅらる
+  symbol_image: natural.svg
+  official_meaning: シャープやフラットを取り消して元の音にもどす
+  child_meaning: シャープやフラットをとりけして、元の音にもどすしるし
+  playing_point: ナチュラルがついたら、白いけんばんの元の音にもどろう
+  categories:
+    - 変化記号
+  features:
+    - たて線
+    - よこ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 56
+    - title: いちばん親切な音楽記号用語事典
+      page: 55
+- name: 4分の3拍子
+  furigana: よんぶんのさんびょうし
+  symbol_image: three_four.svg
+  official_meaning: 1小節に4分音符が3つ入る。ワルツのリズム
+  child_meaning: 1しょうせつに『タン』が3つ。くるくるおどるワルツのリズム
+  playing_point: 『ズン・チャッ・チャッ』と1はく目を少し強めにひこう
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 45
+    - title: いちばん親切な音楽記号用語事典
+      page: 48
+- name: 4分の2拍子
+  furigana: よんぶんのにびょうし
+  symbol_image: two_four.svg
+  official_meaning: 1小節に4分音符が2つ入る。行進曲のリズム
+  child_meaning: 1しょうせつに『タン』が2つ。こうしん（マーチ）のリズム
+  playing_point: 『いち・に、いち・に』と歩くように元気よくひこう
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 44
+    - title: いちばん親切な音楽記号用語事典
+      page: 47
+- name: 8分の6拍子
+  furigana: はちぶんのろくびょうし
+  symbol_image: six_eight.svg
+  official_meaning: 1小節に8分音符が6つ入る。ゆれるようなリズム
+  child_meaning: 8分音符(はちぶおんぷ)が6つ入る。ブランコみたいにゆれるリズム
+  playing_point: 『いち・に・さん、し・ご・ろく』と3つずつ分けて、1と4を少しだいじに
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 51
+    - title: いちばん親切な音楽記号用語事典
+      page: 47
+- name: ピアニッシモ
+  furigana: ぴあにっしも
+  symbol_image: pianissimo.svg
+  official_meaning: とても弱く
+  child_meaning: とっても小さな音で。ないしょ話みたいに
+  playing_point: けんばんの近くから、ゆび先でそっとおさえよう。音がきえないように気をつけて
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 65
+    - title: いちばん親切な音楽記号用語事典
+      page: 100
+- name: メゾピアノ
+  furigana: めぞぴあの
+  symbol_image: mezzo_piano.svg
+  official_meaning: 少し弱く
+  child_meaning: 少し小さな音で
+  playing_point: ふつうより少しやさしく。ピアノ（p）とのちがいを聞きくらべてみよう
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 63
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: メゾフォルテ
+  furigana: めぞふぉるて
+  symbol_image: mezzo_forte.svg
+  official_meaning: 少し強く
+  child_meaning: 少し大きな音で
+  playing_point: ふつうの声でお話しするくらいの音でひこう
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 59
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: フォルティッシモ
+  furigana: ふぉるてぃっしも
+  symbol_image: fortissimo.svg
+  official_meaning: とても強く
+  child_meaning: とっても大きな音で
+  playing_point: 体のおもさをのせて、ひびく音で。かたに力が入りすぎないように
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 61
+    - title: いちばん親切な音楽記号用語事典
+      page: 100
+- name: クレッシェンド
+  furigana: くれっしぇんど
+  symbol_image: crescendo.svg
+  official_meaning: だんだん強く
+  child_meaning: だんだん大きく。口がひらいていく形
+  playing_point: さいしょから大きくしすぎないのがコツ。少しずつ大きくしていこう
+  categories:
+    - 強弱記号
+  features:
+    - ななめ線
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 67
+    - title: いちばん親切な音楽記号用語事典
+      page: 105
