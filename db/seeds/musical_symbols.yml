@@ -1,11 +1,11 @@
-# 音楽記号（musical_symbols）最初に入れる10個
+# 音楽記号（musical_symbols）
 # categories / features：categories.yml・features.yml の name で指定する
 # sources：sources.yml の title と、その資料のページ（page）を組で指定する
 - name: ト音記号
   furigana: とおんきごう
   symbol_image: treble_clef.svg
   official_meaning: 高い音の楽譜に書かれる。右手のパートでよく使う
-  child_meaning: 高い音のがくふだよ、のしるし。おもに右手でひくよ
+  child_meaning: たかい音のがくふだよ、のしるし。おもに右手でひくよ
   playing_point: 下から2本目の線がソの音。うずまきがはじまる線をおぼえよう
   categories:
     - 音部記号
@@ -155,3 +155,165 @@
       page: 143
     - title: いちばん親切な音楽記号用語事典
       page: 115
+- name: ヘ音記号
+  furigana: へおんきごう
+  symbol_image: bass_clef.svg
+  official_meaning: 低い音の楽譜に書かれる。左手のパートでよく使う
+  child_meaning: ひくい音のがくふだよ、のしるし。おもに左手でひくよ
+  playing_point: 2つの点にはさまれた線（上から2本目）がファの音だよ
+  categories:
+    - 音部記号
+  features:
+    - 点
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 41
+    - title: いちばん親切な音楽記号用語事典
+      page: 14
+- name: 全音符
+  furigana: ぜんおんぷ
+  symbol_image: whole_note.svg
+  official_meaning: 4分音符4つ分の長さの音
+  child_meaning: いちばん長〜い音。ぼうがない、白いまんまるの音符(おんぷ)
+  playing_point: 『いち・に・さん・し』と4つ数えるあいだ、ゆびをはなさずにおさえておこう
+  categories:
+    - 音符
+  features:
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 20
+    - title: いちばん親切な音楽記号用語事典
+      page: 24
+- name: 2分音符
+  furigana: にぶおんぷ
+  symbol_image: half_note.svg
+  official_meaning: 4分音符2つ分の長さの音
+  child_meaning: 白い玉にぼうがついた音符(おんぷ)。全音符(ぜんおんぷ)の半分の長さ
+  playing_point: 『いち・に』と2つ数えるあいだ、のばしておこう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 21
+    - title: いちばん親切な音楽記号用語事典
+      page: 24
+- name: 8分音符
+  furigana: はちぶおんぷ
+  symbol_image: eighth_note.svg
+  official_meaning: 4分音符の半分の長さの音
+  child_meaning: はたが1本ついた音符(おんぷ)。4分音符(しぶおんぷ)の半分のみじかい音
+  playing_point: 2つで『タ・タ』。『いち と に と』と数えるとリズムがそろうよ
+  categories:
+    - 音符
+  features:
+    - たて線
+    - まがった線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 23
+    - title: いちばん親切な音楽記号用語事典
+      page: 25
+- name: 16分音符
+  furigana: じゅうろくぶおんぷ
+  symbol_image: sixteenth_note.svg
+  official_meaning: 8分音符の半分の長さの音
+  child_meaning: はたが2本の音符(おんぷ)。もっとみじかい、すばやい音
+  playing_point: 4つで1はく。『タカタカ』と言いながら、ゆっくりかられんしゅうしよう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - まがった線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 24
+    - title: いちばん親切な音楽記号用語事典
+      page: 25
+- name: 付点
+  furigana: ふてん
+  symbol_image: augmentation_dot.svg
+  official_meaning: 音符や休符の右の点。もとの長さの半分をたす
+  child_meaning: 音符(おんぷ)のおしりの小さな点。もとの長さの半分をプラスするよ
+  playing_point: 付点2分音符(ふてんにぶおんぷ)なら 2＋1＝3はく。点を見たら長さをたし算しよう
+  categories:
+    - 音符
+    - 休符
+  features:
+    - 点
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 25
+    - title: いちばん親切な音楽記号用語事典
+      page: 33
+- name: 3連符
+  furigana: さんれんぷ
+  symbol_image: triplet.svg
+  official_meaning: 2つ分の長さに3つの音を同じ長さで入れる
+  child_meaning: 3つの音をなかよく同じ長さで入れるしるし
+  playing_point: 『た・ま・ご』と3つを同じ長さで言いながらひこう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - よこ線
+    - 丸
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 36
+    - title: いちばん親切な音楽記号用語事典
+      page: 42
+- name: 2分休符
+  furigana: にぶきゅうふ
+  symbol_image: half_rest.svg
+  official_meaning: 2拍分休む
+  child_meaning: 2はくお休み。線の上にのっかった四角
+  playing_point: 『ぶらさがる＝全休符(ぜんきゅうふ)、のっかる＝2分休符(にぶきゅうふ)』とおぼえよう
+  categories:
+    - 休符
+  features:
+    - 四角
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 29
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: 4分休符
+  furigana: しぶきゅうふ
+  symbol_image: quarter_rest.svg
+  official_meaning: 1拍分休む
+  child_meaning: 1はくお休み。いなずまみたいな形
+  playing_point: お休みの間に、つぎの音のゆびのじゅんびをしよう
+  categories:
+    - 休符
+  features:
+    - ななめ線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 30
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: 8分休符
+  furigana: はちぶきゅうふ
+  symbol_image: eighth_rest.svg
+  official_meaning: 半拍分休む
+  child_meaning: 半はくお休み。数字の7みたいな形
+  playing_point: すぐつぎの音がくるよ。心の中で『ウ』と言ってからつぎをひこう
+  categories:
+    - 休符
+  features:
+    - 点
+    - ななめ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 31
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
