@@ -1,6 +1,7 @@
 class CategoriesController < ApplicationController
   def index
-    @categories = Category.order(:position).includes(:musical_symbols)
+    @categories = Category.order(:position)
+    @symbol_counts = SymbolCategory.group(:category_id).count
   end
 
   def show
