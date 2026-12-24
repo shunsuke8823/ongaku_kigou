@@ -470,3 +470,160 @@
       page: 67
     - title: いちばん親切な音楽記号用語事典
       page: 105
+- name: デクレッシェンド
+  furigana: でくれっしぇんど
+  symbol_image: decrescendo.svg
+  official_meaning: だんだん弱く（ディミヌエンド dim. も同じ意味）
+  child_meaning: だんだん小さく。口がとじていく形
+  playing_point: きゅうに小さくしないで、少しずつ小さく。dim.も同じいみだよ
+  categories:
+    - 強弱記号
+  features:
+    - ななめ線
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 68
+    - title: いちばん親切な音楽記号用語事典
+      page: 105
+- name: テヌート
+  furigana: てぬーと
+  symbol_image: tenuto.svg
+  official_meaning: 音の長さをたっぷり保って弾く
+  child_meaning: 音の長さをたっぷりだいじにのばしてね、のしるし
+  playing_point: けんばんのそこまでおさえて、さいごまでゆびをはなさないでね
+  categories:
+    - 奏法記号
+  features:
+    - よこ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 116
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: スラー
+  furigana: すらー
+  symbol_image: slur.svg
+  official_meaning: 音と音をなめらかにつなげて弾く
+  child_meaning: ちがう高さの音を、なめらかにつなげるしるし
+  playing_point: つぎの音をおさえてから前の音をはなして、すき間をつくらない。おわりの音でふわっと手を上げよう
+  categories:
+    - 奏法記号
+  features:
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 117
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: タイ
+  furigana: たい
+  symbol_image: tie.svg
+  official_meaning: 同じ高さの音をつないで1つの長い音にする
+  child_meaning: 同じ高さの音をつないで、1つの長い音にするしるし
+  playing_point: 2つ目の音はひきなおさず、おさえたまま長さをたそう。スラーとは音の高さで見分けよう
+  categories:
+    - 奏法記号
+  features:
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 118
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: フェルマータ
+  furigana: ふぇるまーた
+  symbol_image: fermata.svg
+  official_meaning: その音や休符をほどよくのばす
+  child_meaning: この音をちょっと長くのばしてね、のしるし。目みたいな形
+  playing_point: いつもの長さより少し長めに。きょくのかんじに合わせてのばそう
+  categories:
+    - 奏法記号
+  features:
+    - 点
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 75
+    - title: いちばん親切な音楽記号用語事典
+      page: 114
+- name: リピート記号
+  furigana: りぴーときごう
+  symbol_image: repeat_sign.svg
+  official_meaning: かこまれた部分をもう一度くり返す
+  child_meaning: かこまれたところを、もう1回ひいてね、のしるし
+  playing_point: 点が内がわについた線をさがそう。はじまりの記号(きごう)がなければきょくのはじめにもどるよ
+  categories:
+    - 反復記号
+  features:
+    - 点
+    - たて線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 102
+    - title: いちばん親切な音楽記号用語事典
+      page: 76
+- name: 1番かっこ・2番かっこ
+  furigana: いちばんかっこ・にばんかっこ
+  symbol_image: endings.svg
+  official_meaning: 1回目は1番かっこ、くり返した2回目は2番かっこを弾く
+  child_meaning: 1回目は1番、2回目は2番の道を通ってね、のしるし
+  playing_point: 2回目は1番かっこをとばして、2番かっこへジャンプ！
+  categories:
+    - 反復記号
+  features:
+    - たて線
+    - よこ線
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 103
+    - title: いちばん親切な音楽記号用語事典
+      page: 76
+- name: ダ・カーポ
+  furigana: だ・かーぽ
+  symbol_image: da_capo.svg
+  official_meaning: 曲のはじめにもどる
+  child_meaning: きょくのいちばんさいしょにもどってね、のしるし
+  playing_point: もどったあとのフィーネ（Fine）やコーダを見のがさないように、先にチェックしておこう
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 107
+    - title: いちばん親切な音楽記号用語事典
+      page: 77
+- name: ダル・セーニョ
+  furigana: だる・せーにょ
+  symbol_image: dal_segno.svg
+  official_meaning: セーニョ記号のところにもどる
+  child_meaning: セーニョ記号(きごう)のところまでもどってね、のしるし
+  playing_point: ひく前に、セーニョ記号(きごう)のばしょをゆびでさがしておくとあわてないよ
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 109
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
+- name: セーニョ
+  furigana: せーにょ
+  symbol_image: segno.svg
+  official_meaning: D.S.でもどってくる場所の目じるし
+  child_meaning: ダル・セーニョ（D.S.）でもどってくるばしょの目じるし
+  playing_point: 1回目はそのままひいてOK。ダル・セーニョ（D.S.）が出てきたらここにもどるよ
+  categories:
+    - 反復記号
+  features:
+    - 点
+    - ななめ線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 104
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
