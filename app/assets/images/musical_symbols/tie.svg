@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="タイ">
+  <title>タイ</title>
+<line x1="20" y1="40" x2="180" y2="40" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="60" x2="180" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="80" x2="180" y2="80" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="100" x2="180" y2="100" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="120" x2="180" y2="120" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <g opacity="0.3">
+    <ellipse cx="68" cy="100" rx="13" ry="9" transform="rotate(-20 68 100)" fill="currentColor"/>
+    <line x1="79.5" y1="97" x2="79.5" y2="40" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g opacity="0.3">
+    <ellipse cx="132" cy="100" rx="13" ry="9" transform="rotate(-20 132 100)" fill="currentColor"/>
+    <line x1="143.5" y1="97" x2="143.5" y2="40" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <path d="M 66 114 C 86 136, 114 136, 134 114 C 114 128, 86 128, 66 114 Z" fill="currentColor"/>
+</svg>

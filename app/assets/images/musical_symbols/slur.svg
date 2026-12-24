@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="スラー">
+  <title>スラー</title>
+<line x1="20" y1="40" x2="180" y2="40" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="60" x2="180" y2="60" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="80" x2="180" y2="80" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="100" x2="180" y2="100" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <line x1="20" y1="120" x2="180" y2="120" stroke="currentColor" stroke-width="1.5" opacity="0.3"/>
+  <g opacity="0.3">
+    <ellipse cx="52" cy="110" rx="13" ry="9" transform="rotate(-20 52 110)" fill="currentColor"/>
+    <line x1="63.5" y1="107" x2="63.5" y2="50" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g opacity="0.3">
+    <ellipse cx="100" cy="100" rx="13" ry="9" transform="rotate(-20 100 100)" fill="currentColor"/>
+    <line x1="111.5" y1="97" x2="111.5" y2="40" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g opacity="0.3">
+    <ellipse cx="148" cy="90" rx="13" ry="9" transform="rotate(-20 148 90)" fill="currentColor"/>
+    <line x1="159.5" y1="87" x2="159.5" y2="30" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <path d="M 46 124 C 76 148, 128 140, 154 106 C 126 132, 76 138, 46 124 Z" fill="currentColor"/>
+</svg>
