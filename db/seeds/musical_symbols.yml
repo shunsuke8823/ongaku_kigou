@@ -627,3 +627,156 @@
       page: 104
     - title: いちばん親切な音楽記号用語事典
       page: 78
+- name: コーダ
+  furigana: こーだ
+  symbol_image: coda.svg
+  official_meaning: くり返しのあとコーダ記号から次のコーダ記号へとぶ
+  child_meaning: コーダへジャンプ！のしるし。まるに十字の形
+  playing_point: 1回目は通りすぎてOK。もどった2回目に、つぎのコーダ記号(きごう)へとぶよ
+  categories:
+    - 反復記号
+  features:
+    - たて線
+    - よこ線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 104
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
+- name: フィーネ
+  furigana: ふぃーね
+  symbol_image: fine.svg
+  official_meaning: くり返したあと、ここで曲がおわる
+  child_meaning: くりかえしたあと、ここでおしまい、のしるし
+  playing_point: 1回目はそのまま先へ。ダ・カーポ（D.C.）やダル・セーニョ（D.S.）でもどったあと、フィーネ（Fine）でおわろう
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 111
+    - title: いちばん親切な音楽記号用語事典
+      page: 77
+- name: アダージョ
+  furigana: あだーじょ
+  symbol_image: adagio.svg
+  official_meaning: ゆるやかに
+  child_meaning: ゆっくり、ゆったりと
+  playing_point: ゆっくりでも音がとぎれないように、1つ1つていねいに
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 78
+    - title: いちばん親切な音楽記号用語事典
+      page: 87
+- name: アンダンテ
+  furigana: あんだんて
+  symbol_image: andante.svg
+  official_meaning: 歩くような速さで
+  child_meaning: 歩くくらいのはやさで
+  playing_point: てくてく歩くリズムを思いうかべよう。いそがず、のんびりしすぎず
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 79
+    - title: いちばん親切な音楽記号用語事典
+      page: 87
+- name: モデラート
+  furigana: もでらーと
+  symbol_image: moderato.svg
+  official_meaning: 中くらいの速さで
+  child_meaning: ちょうどいい、中くらいのはやさで
+  playing_point: はやくなったりおそくなったりしないよう、同じはやさをキープしよう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 80
+    - title: いちばん親切な音楽記号用語事典
+      page: 88
+- name: アレグロ
+  furigana: あれぐろ
+  symbol_image: allegro.svg
+  official_meaning: 速く、いきいきと
+  child_meaning: はやく、元気に、いきいきと
+  playing_point: まずはゆっくりれんしゅうして、ひけるようになったら少しずつはやくしよう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 81
+    - title: いちばん親切な音楽記号用語事典
+      page: 89
+- name: リタルダンド
+  furigana: りたるだんど
+  symbol_image: ritardando.svg
+  official_meaning: だんだんおそく
+  child_meaning: だんだんゆっくりに
+  playing_point: きゅうにブレーキをかけず、少しずつゆっくりに。きょくのおわりによく出てくるよ
+  categories:
+    - 速度記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 97
+    - title: いちばん親切な音楽記号用語事典
+      page: 93
+- name: ア・テンポ
+  furigana: あ・てんぽ
+  symbol_image: a_tempo.svg
+  official_meaning: もとの速さにもどす
+  child_meaning: もとのはやさにもどってね
+  playing_point: ゆっくりになる前のはやさを思い出して、もどろう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 84
+    - title: いちばん親切な音楽記号用語事典
+      page: 95
+- name: ペダル記号
+  furigana: ぺだるきごう
+  symbol_image: pedal.svg
+  official_meaning: Ped.で右のペダルをふみ、＊ではなす
+  child_meaning: 右のペダルをふむ・はなすのしるし
+  playing_point: Ped.でふんで＊ではなす。かかとはゆかにつけたまま、つま先でふもう
+  categories:
+    - そのほか
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 126
+    - title: いちばん親切な音楽記号用語事典
+      page: 131
+- name: オッターヴァ
+  furigana: おったーゔぁ
+  symbol_image: ottava.svg
+  official_meaning: 書いてある音より1オクターブ高く弾く
+  child_meaning: 書いてある音より1オクターブ高くひいてね、のしるし
+  playing_point: 点線のあいだは、同じ名前の1つ上の音（ドなら上のド）をひこう。点線がおわったらもとの高さに
+  categories:
+    - そのほか
+  features:
+    - 数字
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 129
+    - title: いちばん親切な音楽記号用語事典
+      page: 20
