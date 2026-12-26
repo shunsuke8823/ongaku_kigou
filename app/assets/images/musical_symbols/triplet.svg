@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="3連符">
+  <title>3連符</title>
+<g >
+    <ellipse cx="48" cy="124" rx="13" ry="9" transform="rotate(-20 48 124)" fill="currentColor"/>
+    <line x1="59.5" y1="121" x2="59.5" y2="56" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g >
+    <ellipse cx="98" cy="124" rx="13" ry="9" transform="rotate(-20 98 124)" fill="currentColor"/>
+    <line x1="109.5" y1="121" x2="109.5" y2="56" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <g >
+    <ellipse cx="148" cy="124" rx="13" ry="9" transform="rotate(-20 148 124)" fill="currentColor"/>
+    <line x1="159.5" y1="121" x2="159.5" y2="56" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <rect x="57.75" y="50" width="103.5" height="10" fill="currentColor"/>
+  <text x="110" y="40" font-family="'Times New Roman', Times, 'Noto Serif', serif" font-size="36" font-weight="bold" text-anchor="middle" fill="currentColor" >3</text>
+</svg>

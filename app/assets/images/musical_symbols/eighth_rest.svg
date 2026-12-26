@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="8分休符">
+  <title>8分休符</title>
+<g transform="translate(-116.70 -85.00) scale(2.2)">
+  <circle cx="93" cy="62.5" r="5" fill="currentColor"/>
+  <path d="M 92 66 C 99 69, 105 67, 109 58 L 97 92" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

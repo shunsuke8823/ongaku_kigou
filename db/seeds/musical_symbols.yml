@@ -1,11 +1,11 @@
-# 音楽記号（musical_symbols）最初に入れる10個
+# 音楽記号（musical_symbols）
 # categories / features：categories.yml・features.yml の name で指定する
 # sources：sources.yml の title と、その資料のページ（page）を組で指定する
 - name: ト音記号
   furigana: とおんきごう
   symbol_image: treble_clef.svg
   official_meaning: 高い音の楽譜に書かれる。右手のパートでよく使う
-  child_meaning: 高い音のがくふだよ、のしるし。おもに右手でひくよ
+  child_meaning: たかい音のがくふだよ、のしるし。おもに右手でひくよ
   playing_point: 下から2本目の線がソの音。うずまきがはじまる線をおぼえよう
   categories:
     - 音部記号
@@ -155,3 +155,628 @@
       page: 143
     - title: いちばん親切な音楽記号用語事典
       page: 115
+- name: ヘ音記号
+  furigana: へおんきごう
+  symbol_image: bass_clef.svg
+  official_meaning: 低い音の楽譜に書かれる。左手のパートでよく使う
+  child_meaning: ひくい音のがくふだよ、のしるし。おもに左手でひくよ
+  playing_point: 2つの点にはさまれた線（上から2本目）がファの音だよ
+  categories:
+    - 音部記号
+  features:
+    - 点
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 41
+    - title: いちばん親切な音楽記号用語事典
+      page: 14
+- name: 全音符
+  furigana: ぜんおんぷ
+  symbol_image: whole_note.svg
+  official_meaning: 4分音符4つ分の長さの音
+  child_meaning: いちばん長〜い音。ぼうがない、白いまんまるの音符(おんぷ)
+  playing_point: 『いち・に・さん・し』と4つ数えるあいだ、ゆびをはなさずにおさえておこう
+  categories:
+    - 音符
+  features:
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 20
+    - title: いちばん親切な音楽記号用語事典
+      page: 24
+- name: 2分音符
+  furigana: にぶおんぷ
+  symbol_image: half_note.svg
+  official_meaning: 4分音符2つ分の長さの音
+  child_meaning: 白い玉にぼうがついた音符(おんぷ)。全音符(ぜんおんぷ)の半分の長さ
+  playing_point: 『いち・に』と2つ数えるあいだ、のばしておこう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 21
+    - title: いちばん親切な音楽記号用語事典
+      page: 24
+- name: 8分音符
+  furigana: はちぶおんぷ
+  symbol_image: eighth_note.svg
+  official_meaning: 4分音符の半分の長さの音
+  child_meaning: はたが1本ついた音符(おんぷ)。4分音符(しぶおんぷ)の半分のみじかい音
+  playing_point: 2つで『タ・タ』。『いち と に と』と数えるとリズムがそろうよ
+  categories:
+    - 音符
+  features:
+    - たて線
+    - まがった線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 23
+    - title: いちばん親切な音楽記号用語事典
+      page: 25
+- name: 16分音符
+  furigana: じゅうろくぶおんぷ
+  symbol_image: sixteenth_note.svg
+  official_meaning: 8分音符の半分の長さの音
+  child_meaning: はたが2本の音符(おんぷ)。もっとみじかい、すばやい音
+  playing_point: 4つで1はく。『タカタカ』と言いながら、ゆっくりかられんしゅうしよう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - まがった線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 24
+    - title: いちばん親切な音楽記号用語事典
+      page: 25
+- name: 付点
+  furigana: ふてん
+  symbol_image: augmentation_dot.svg
+  official_meaning: 音符や休符の右の点。もとの長さの半分をたす
+  child_meaning: 音符(おんぷ)のおしりの小さな点。もとの長さの半分をプラスするよ
+  playing_point: 付点2分音符(ふてんにぶおんぷ)なら 2＋1＝3はく。点を見たら長さをたし算しよう
+  categories:
+    - 音符
+    - 休符
+  features:
+    - 点
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 25
+    - title: いちばん親切な音楽記号用語事典
+      page: 33
+- name: 3連符
+  furigana: さんれんぷ
+  symbol_image: triplet.svg
+  official_meaning: 2つ分の長さに3つの音を同じ長さで入れる
+  child_meaning: 3つの音をなかよく同じ長さで入れるしるし
+  playing_point: 『た・ま・ご』と3つを同じ長さで言いながらひこう
+  categories:
+    - 音符
+  features:
+    - たて線
+    - よこ線
+    - 丸
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 36
+    - title: いちばん親切な音楽記号用語事典
+      page: 42
+- name: 2分休符
+  furigana: にぶきゅうふ
+  symbol_image: half_rest.svg
+  official_meaning: 2拍分休む
+  child_meaning: 2はくお休み。線の上にのっかった四角
+  playing_point: 『ぶらさがる＝全休符(ぜんきゅうふ)、のっかる＝2分休符(にぶきゅうふ)』とおぼえよう
+  categories:
+    - 休符
+  features:
+    - 四角
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 29
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: 4分休符
+  furigana: しぶきゅうふ
+  symbol_image: quarter_rest.svg
+  official_meaning: 1拍分休む
+  child_meaning: 1はくお休み。いなずまみたいな形
+  playing_point: お休みの間に、つぎの音のゆびのじゅんびをしよう
+  categories:
+    - 休符
+  features:
+    - ななめ線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 30
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: 8分休符
+  furigana: はちぶきゅうふ
+  symbol_image: eighth_rest.svg
+  official_meaning: 半拍分休む
+  child_meaning: 半はくお休み。数字の7みたいな形
+  playing_point: すぐつぎの音がくるよ。心の中で『ウ』と言ってからつぎをひこう
+  categories:
+    - 休符
+  features:
+    - 点
+    - ななめ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 31
+    - title: いちばん親切な音楽記号用語事典
+      page: 28
+- name: フラット
+  furigana: ふらっと
+  symbol_image: flat.svg
+  official_meaning: 音を半音（すぐとなりの鍵盤）下げる
+  child_meaning: 音を半音下げるしるし。すぐ左どなりのけんばんをひくよ
+  playing_point: 黒いけんばんになることが多いよ。同じしょうせつの中なら、あとの同じ音もフラットのまま
+  categories:
+    - 変化記号
+  features:
+    - たて線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 55
+    - title: いちばん親切な音楽記号用語事典
+      page: 55
+- name: ナチュラル
+  furigana: なちゅらる
+  symbol_image: natural.svg
+  official_meaning: シャープやフラットを取り消して元の音にもどす
+  child_meaning: シャープやフラットをとりけして、元の音にもどすしるし
+  playing_point: ナチュラルがついたら、白いけんばんの元の音にもどろう
+  categories:
+    - 変化記号
+  features:
+    - たて線
+    - よこ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 56
+    - title: いちばん親切な音楽記号用語事典
+      page: 55
+- name: 4分の3拍子
+  furigana: よんぶんのさんびょうし
+  symbol_image: three_four.svg
+  official_meaning: 1小節に4分音符が3つ入る。ワルツのリズム
+  child_meaning: 1しょうせつに『タン』が3つ。くるくるおどるワルツのリズム
+  playing_point: 『ズン・チャッ・チャッ』と1はく目を少し強めにひこう
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 45
+    - title: いちばん親切な音楽記号用語事典
+      page: 48
+- name: 4分の2拍子
+  furigana: よんぶんのにびょうし
+  symbol_image: two_four.svg
+  official_meaning: 1小節に4分音符が2つ入る。行進曲のリズム
+  child_meaning: 1しょうせつに『タン』が2つ。こうしん（マーチ）のリズム
+  playing_point: 『いち・に、いち・に』と歩くように元気よくひこう
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 44
+    - title: いちばん親切な音楽記号用語事典
+      page: 47
+- name: 8分の6拍子
+  furigana: はちぶんのろくびょうし
+  symbol_image: six_eight.svg
+  official_meaning: 1小節に8分音符が6つ入る。ゆれるようなリズム
+  child_meaning: 8分音符(はちぶおんぷ)が6つ入る。ブランコみたいにゆれるリズム
+  playing_point: 『いち・に・さん、し・ご・ろく』と3つずつ分けて、1と4を少しだいじに
+  categories:
+    - 拍子記号
+  features:
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 51
+    - title: いちばん親切な音楽記号用語事典
+      page: 47
+- name: ピアニッシモ
+  furigana: ぴあにっしも
+  symbol_image: pianissimo.svg
+  official_meaning: とても弱く
+  child_meaning: とっても小さな音で。ないしょ話みたいに
+  playing_point: けんばんの近くから、ゆび先でそっとおさえよう。音がきえないように気をつけて
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 65
+    - title: いちばん親切な音楽記号用語事典
+      page: 100
+- name: メゾピアノ
+  furigana: めぞぴあの
+  symbol_image: mezzo_piano.svg
+  official_meaning: 少し弱く
+  child_meaning: 少し小さな音で
+  playing_point: ふつうより少しやさしく。ピアノ（p）とのちがいを聞きくらべてみよう
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 63
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: メゾフォルテ
+  furigana: めぞふぉるて
+  symbol_image: mezzo_forte.svg
+  official_meaning: 少し強く
+  child_meaning: 少し大きな音で
+  playing_point: ふつうの声でお話しするくらいの音でひこう
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 59
+    - title: いちばん親切な音楽記号用語事典
+      page: 99
+- name: フォルティッシモ
+  furigana: ふぉるてぃっしも
+  symbol_image: fortissimo.svg
+  official_meaning: とても強く
+  child_meaning: とっても大きな音で
+  playing_point: 体のおもさをのせて、ひびく音で。かたに力が入りすぎないように
+  categories:
+    - 強弱記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 61
+    - title: いちばん親切な音楽記号用語事典
+      page: 100
+- name: クレッシェンド
+  furigana: くれっしぇんど
+  symbol_image: crescendo.svg
+  official_meaning: だんだん強く
+  child_meaning: だんだん大きく。口がひらいていく形
+  playing_point: さいしょから大きくしすぎないのがコツ。少しずつ大きくしていこう
+  categories:
+    - 強弱記号
+  features:
+    - ななめ線
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 67
+    - title: いちばん親切な音楽記号用語事典
+      page: 105
+- name: デクレッシェンド
+  furigana: でくれっしぇんど
+  symbol_image: decrescendo.svg
+  official_meaning: だんだん弱く（ディミヌエンド dim. も同じ意味）
+  child_meaning: だんだん小さく。口がとじていく形
+  playing_point: きゅうに小さくしないで、少しずつ小さく。dim.も同じいみだよ
+  categories:
+    - 強弱記号
+  features:
+    - ななめ線
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 68
+    - title: いちばん親切な音楽記号用語事典
+      page: 105
+- name: テヌート
+  furigana: てぬーと
+  symbol_image: tenuto.svg
+  official_meaning: 音の長さをたっぷり保って弾く
+  child_meaning: 音の長さをたっぷりだいじにのばしてね、のしるし
+  playing_point: けんばんのそこまでおさえて、さいごまでゆびをはなさないでね
+  categories:
+    - 奏法記号
+  features:
+    - よこ線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 116
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: スラー
+  furigana: すらー
+  symbol_image: slur.svg
+  official_meaning: 音と音をなめらかにつなげて弾く
+  child_meaning: ちがう高さの音を、なめらかにつなげるしるし
+  playing_point: つぎの音をおさえてから前の音をはなして、すき間をつくらない。おわりの音でふわっと手を上げよう
+  categories:
+    - 奏法記号
+  features:
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 117
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: タイ
+  furigana: たい
+  symbol_image: tie.svg
+  official_meaning: 同じ高さの音をつないで1つの長い音にする
+  child_meaning: 同じ高さの音をつないで、1つの長い音にするしるし
+  playing_point: 2つ目の音はひきなおさず、おさえたまま長さをたそう。スラーとは音の高さで見分けよう
+  categories:
+    - 奏法記号
+  features:
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 118
+    - title: いちばん親切な音楽記号用語事典
+      page: 113
+- name: フェルマータ
+  furigana: ふぇるまーた
+  symbol_image: fermata.svg
+  official_meaning: その音や休符をほどよくのばす
+  child_meaning: この音をちょっと長くのばしてね、のしるし。目みたいな形
+  playing_point: いつもの長さより少し長めに。きょくのかんじに合わせてのばそう
+  categories:
+    - 奏法記号
+  features:
+    - 点
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 75
+    - title: いちばん親切な音楽記号用語事典
+      page: 114
+- name: リピート記号
+  furigana: りぴーときごう
+  symbol_image: repeat_sign.svg
+  official_meaning: かこまれた部分をもう一度くり返す
+  child_meaning: かこまれたところを、もう1回ひいてね、のしるし
+  playing_point: 点が内がわについた線をさがそう。はじまりの記号(きごう)がなければきょくのはじめにもどるよ
+  categories:
+    - 反復記号
+  features:
+    - 点
+    - たて線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 102
+    - title: いちばん親切な音楽記号用語事典
+      page: 76
+- name: 1番かっこ・2番かっこ
+  furigana: いちばんかっこ・にばんかっこ
+  symbol_image: endings.svg
+  official_meaning: 1回目は1番かっこ、くり返した2回目は2番かっこを弾く
+  child_meaning: 1回目は1番、2回目は2番の道を通ってね、のしるし
+  playing_point: 2回目は1番かっこをとばして、2番かっこへジャンプ！
+  categories:
+    - 反復記号
+  features:
+    - たて線
+    - よこ線
+    - 数字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 103
+    - title: いちばん親切な音楽記号用語事典
+      page: 76
+- name: ダ・カーポ
+  furigana: だ・かーぽ
+  symbol_image: da_capo.svg
+  official_meaning: 曲のはじめにもどる
+  child_meaning: きょくのいちばんさいしょにもどってね、のしるし
+  playing_point: もどったあとのフィーネ（Fine）やコーダを見のがさないように、先にチェックしておこう
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 107
+    - title: いちばん親切な音楽記号用語事典
+      page: 77
+- name: ダル・セーニョ
+  furigana: だる・せーにょ
+  symbol_image: dal_segno.svg
+  official_meaning: セーニョ記号のところにもどる
+  child_meaning: セーニョ記号(きごう)のところまでもどってね、のしるし
+  playing_point: ひく前に、セーニョ記号(きごう)のばしょをゆびでさがしておくとあわてないよ
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 109
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
+- name: セーニョ
+  furigana: せーにょ
+  symbol_image: segno.svg
+  official_meaning: D.S.でもどってくる場所の目じるし
+  child_meaning: ダル・セーニョ（D.S.）でもどってくるばしょの目じるし
+  playing_point: 1回目はそのままひいてOK。ダル・セーニョ（D.S.）が出てきたらここにもどるよ
+  categories:
+    - 反復記号
+  features:
+    - 点
+    - ななめ線
+    - まがった線
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 104
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
+- name: コーダ
+  furigana: こーだ
+  symbol_image: coda.svg
+  official_meaning: くり返しのあとコーダ記号から次のコーダ記号へとぶ
+  child_meaning: コーダへジャンプ！のしるし。まるに十字の形
+  playing_point: 1回目は通りすぎてOK。もどった2回目に、つぎのコーダ記号(きごう)へとぶよ
+  categories:
+    - 反復記号
+  features:
+    - たて線
+    - よこ線
+    - 丸
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 104
+    - title: いちばん親切な音楽記号用語事典
+      page: 78
+- name: フィーネ
+  furigana: ふぃーね
+  symbol_image: fine.svg
+  official_meaning: くり返したあと、ここで曲がおわる
+  child_meaning: くりかえしたあと、ここでおしまい、のしるし
+  playing_point: 1回目はそのまま先へ。ダ・カーポ（D.C.）やダル・セーニョ（D.S.）でもどったあと、フィーネ（Fine）でおわろう
+  categories:
+    - 反復記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 111
+    - title: いちばん親切な音楽記号用語事典
+      page: 77
+- name: アダージョ
+  furigana: あだーじょ
+  symbol_image: adagio.svg
+  official_meaning: ゆるやかに
+  child_meaning: ゆっくり、ゆったりと
+  playing_point: ゆっくりでも音がとぎれないように、1つ1つていねいに
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 78
+    - title: いちばん親切な音楽記号用語事典
+      page: 87
+- name: アンダンテ
+  furigana: あんだんて
+  symbol_image: andante.svg
+  official_meaning: 歩くような速さで
+  child_meaning: 歩くくらいのはやさで
+  playing_point: てくてく歩くリズムを思いうかべよう。いそがず、のんびりしすぎず
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 79
+    - title: いちばん親切な音楽記号用語事典
+      page: 87
+- name: モデラート
+  furigana: もでらーと
+  symbol_image: moderato.svg
+  official_meaning: 中くらいの速さで
+  child_meaning: ちょうどいい、中くらいのはやさで
+  playing_point: はやくなったりおそくなったりしないよう、同じはやさをキープしよう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 80
+    - title: いちばん親切な音楽記号用語事典
+      page: 88
+- name: アレグロ
+  furigana: あれぐろ
+  symbol_image: allegro.svg
+  official_meaning: 速く、いきいきと
+  child_meaning: はやく、元気に、いきいきと
+  playing_point: まずはゆっくりれんしゅうして、ひけるようになったら少しずつはやくしよう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 81
+    - title: いちばん親切な音楽記号用語事典
+      page: 89
+- name: リタルダンド
+  furigana: りたるだんど
+  symbol_image: ritardando.svg
+  official_meaning: だんだんおそく
+  child_meaning: だんだんゆっくりに
+  playing_point: きゅうにブレーキをかけず、少しずつゆっくりに。きょくのおわりによく出てくるよ
+  categories:
+    - 速度記号
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 97
+    - title: いちばん親切な音楽記号用語事典
+      page: 93
+- name: ア・テンポ
+  furigana: あ・てんぽ
+  symbol_image: a_tempo.svg
+  official_meaning: もとの速さにもどす
+  child_meaning: もとのはやさにもどってね
+  playing_point: ゆっくりになる前のはやさを思い出して、もどろう
+  categories:
+    - 速度記号
+  features:
+    - ながい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 84
+    - title: いちばん親切な音楽記号用語事典
+      page: 95
+- name: ペダル記号
+  furigana: ぺだるきごう
+  symbol_image: pedal.svg
+  official_meaning: Ped.で右のペダルをふみ、＊ではなす
+  child_meaning: 右のペダルをふむ・はなすのしるし
+  playing_point: Ped.でふんで＊ではなす。かかとはゆかにつけたまま、つま先でふもう
+  categories:
+    - そのほか
+  features:
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 126
+    - title: いちばん親切な音楽記号用語事典
+      page: 131
+- name: オッターヴァ
+  furigana: おったーゔぁ
+  symbol_image: ottava.svg
+  official_meaning: 書いてある音より1オクターブ高く弾く
+  child_meaning: 書いてある音より1オクターブ高くひいてね、のしるし
+  playing_point: 点線のあいだは、同じ名前の1つ上の音（ドなら上のド）をひこう。点線がおわったらもとの高さに
+  categories:
+    - そのほか
+  features:
+    - 数字
+    - みじかい文字
+  sources:
+    - title: ありそうでなかった 形から引ける音楽記号辞典 ジュニア版
+      page: 129
+    - title: いちばん親切な音楽記号用語事典
+      page: 20

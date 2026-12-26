@@ -8,4 +8,13 @@ module FeaturesHelper
       furigana
     end
   end
+
+  def toggle_feature_ids(selected_feature_ids, feature_id)
+    selected = selected_feature_ids.include?(feature_id)
+    if selected
+      selected_feature_ids - [ feature_id ]
+    else
+      selected_feature_ids + [ feature_id ]
+    end
+  end
 end

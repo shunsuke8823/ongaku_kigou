@@ -30,6 +30,12 @@ RSpec.describe "Categories", type: :request do
       get categories_path
       expect(response.body).to have_link(href: category_path(category_one))
     end
+
+    it "記号がないカテゴリは0こと表示される" do
+      create(:category, name: "そのほか", furigana: "そのほか", category_image: "other.svg", position: 3)
+      get categories_path
+      expect(response.body).to include("そのほか", "0こ")
+    end
   end
 
   describe "GET /categories/:id" do

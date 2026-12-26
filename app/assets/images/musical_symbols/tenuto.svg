@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="テヌート">
+  <title>テヌート</title>
+<g opacity="0.3">
+    <ellipse cx="96" cy="84" rx="13" ry="9" transform="rotate(-20 96 84)" fill="currentColor"/>
+    <line x1="107.5" y1="81" x2="107.5" y2="14" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+  <line x1="74" y1="122" x2="118" y2="122" stroke="currentColor" stroke-width="7" stroke-linecap="round"/>
+</svg>

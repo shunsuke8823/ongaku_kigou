@@ -8,6 +8,7 @@ class ShapeSearchesController < ApplicationController
 
     if @selected_feature_ids.any?
       @found_symbols = MusicalSymbol.with_all_features(@selected_feature_ids)
+      @last_feature = @selected_features.find { |feature| feature.id == @selected_feature_ids.last }
     end
   end
 end

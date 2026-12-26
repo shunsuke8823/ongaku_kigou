@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="2分音符">
+  <title>2分音符</title>
+<g transform="translate(-30 -24) scale(1.3)">
+  <g >
+    <path d="M 81.78 120.45 a 13 9 -20 1 0 24.43 -8.89 a 13 9 -20 1 0 -24.43 8.89 Z M 85.34 121.00 a 10 4 -30 1 0 17.32 -10.00 a 10 4 -30 1 0 -17.32 10.00 Z" fill="currentColor" fill-rule="evenodd"/>
+    <line x1="105.5" y1="113" x2="105.5" y2="36" stroke="currentColor" stroke-width="3.5"/>
+  </g>
+</g>
+</svg>

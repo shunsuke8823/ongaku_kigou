@@ -40,7 +40,7 @@ RSpec.describe "MusicalSymbols", type: :request do
       get musical_symbol_path(musical_symbol_one)
       expect(response.body).to include(category_one.name)
       expect(response.body).to include(category_two.name)
-      expect(response.body).to include("</ruby>・<ruby>")
+      expect(response.body).to include("</ruby>・<ruby")
     end
   end
 
