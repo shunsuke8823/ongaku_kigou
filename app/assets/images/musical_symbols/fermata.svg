@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="フェルマータ">
+  <title>フェルマータ</title>
+<g transform="translate(-80.00 -53.20) scale(1.800)">
+  <path d="M 66 92 C 66 44, 134 44, 134 92 C 129 62, 71 62, 66 92 Z" fill="currentColor"/>
+  <circle cx="100" cy="84" r="5.5" fill="currentColor"/>
+</g>
+</svg>

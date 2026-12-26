@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 160" width="200" height="160" role="img" aria-label="フラット">
+  <title>フラット</title>
+<g transform="translate(-123.65 -33.40) scale(2.100)">
+  <line x1="95" y1="26" x2="95" y2="82" stroke="currentColor" stroke-width="1.9"/>
+  <path fill-rule="evenodd" fill="currentColor" d="M 95 64 C 105 54, 121 58, 113 71 C 108 78, 100 80, 95 82 Z M 97 68.5 C 103 62, 113 63, 108 71 C 105 75, 100 77, 97 78.5 Z"/>
+</g>
+</svg>
