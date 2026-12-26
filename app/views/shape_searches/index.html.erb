@@ -10,12 +10,7 @@
     <div class="grid grid-cols-5 gap-x-1 gap-y-3.5">
       <% @features.each do |feature| %>
         <% selected = @selected_feature_ids.include?(feature.id) %>
-        <% if selected %>
-          <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-        <% else %>
-          <% next_feature_ids = @selected_feature_ids + [feature.id] %>
-        <% end %>
-        <%= link_to shape_searches_path(feature_ids: next_feature_ids), class: "flex flex-col items-center gap-1.5 pt-1" do %>
+        <%= link_to shape_searches_path(feature_ids: toggle_feature_ids(@selected_feature_ids, feature.id)), class: "flex flex-col items-center gap-1.5 pt-1" do %>
           <span class="<%= class_names(
             "relative flex justify-center items-center size-14.5 rounded-full border-3",
             "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
@@ -46,8 +41,7 @@
       <% if @selected_feature_ids.any? %>
         <div class="flex flex-wrap gap-2">
           <% @selected_features.each do |feature| %>
-            <% next_feature_ids = @selected_feature_ids - [feature.id] %>
-            <%= link_to shape_searches_path(feature_ids: next_feature_ids),
+            <%= link_to shape_searches_path(feature_ids: toggle_feature_ids(@selected_feature_ids, feature.id)),
                   class: "flex items-center gap-1.5 min-h-11 rounded-full bg-coral text-white font-black pl-3.5 pr-2.5",
                   aria: { label: "#{feature.furigana}を はずす" } do %>
               <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-8" %>
@@ -70,7 +64,7 @@
           <p class="text-[15px] font-bold">かたちを へらして みよう</p>
           <div class="grid grid-cols-2 gap-2.5 w-full text-center">
             <%= link_to "#{ last_feature.furigana }を はずす",
-                  shape_searches_path(feature_ids: @selected_feature_ids - [ last_id ] ),
+                  shape_searches_path(feature_ids: toggle_feature_ids(@selected_feature_ids, last_id)),
                   class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-coral text-base text-white font-black break-keep" %>
             <%= link_to "いちらんを みる", categories_path,
                   class: "flex justify-center items-center min-h-14 rounded-[18px] px-2 bg-mint-light text-base text-mint-dark font-black border-3 border-mint break-keep",
