@@ -4,6 +4,11 @@ Rails.application.routes.draw do
   resources :name_searches, only: [ :index ]
   resources :musical_symbols, only: [ :show ]
   resources :categories, only: [ :index, :show ]
+
+  get "how_to_use", to: "static_pages#how_to_use"
+  get "terms", to: "static_pages#terms"
+  get "privacy", to: "static_pages#privacy"
+
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
 
   # Reveal health status on /up that returns 200 if the app boots with no exceptions, otherwise 500.
