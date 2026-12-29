@@ -12,11 +12,11 @@
         <% selected = @selected_feature_ids.include?(feature.id) %>
         <%= link_to shape_searches_path(feature_ids: toggle_feature_ids(@selected_feature_ids, feature.id)), class: "flex flex-col items-center gap-1.5 pt-1" do %>
           <span class="<%= class_names(
-            "relative flex justify-center items-center size-14.5 rounded-full border-3",
+            "relative flex justify-center items-center size-14.5 md:size-20 rounded-full border-3",
             "border-peach-deep bg-white text-coral shadow-pop-deep": !selected,
             "border-coral-dark bg-coral text-white shadow-pressed translate-y-1": selected
           ) %>">
-            <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7" %>
+            <%= inline_svg_tag "features/#{feature.feature_image}", aria_hidden: true, class: "size-7 md:size-10" %>
             <% if selected %>
               <span class="absolute -top-1.5 -right-1.5 flex justify-center items-center size-6 rounded-full border-2 border-white bg-ink">
                 <%= inline_svg_tag "icons/check.svg", aria_hidden: true, class: "size-3.5" %>
@@ -25,7 +25,7 @@
             <% end %>
           </span>
           <p class="<%= class_names(
-            "whitespace-pre-line text-center text-[13px] leading-snug rounded-lg px-1 py-0.5 mt-1",
+            "whitespace-pre-line text-center text-[13px] md:text-lg leading-snug rounded-lg px-1 py-0.5 mt-1",
             "text-ink font-bold": !selected,
             "bg-ink text-white font-black": selected
           ) %>"><%= button_label(feature.furigana) %></p>
